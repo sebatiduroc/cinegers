@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-11-28T14:23+01:00",
- "du": "2026-11-28",
- "au": "2026-12-04",
+ "genere_le": "2026-11-29T14:39+01:00",
+ "du": "2026-11-29",
+ "au": "2026-12-05",
  "cinemas": [
   {
    "id": "P1039",
@@ -85,25 +85,6 @@
    ],
    "synopsis": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?"
   },
-  "1000034007": {
-   "titre": "Scrooge",
-   "titre_original": "Ebenezer",
-   "affiche": "https://all.web.img.acsta.net/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-   "genres": "Fantastique, Drame, Aventure",
-   "duree_min": 116,
-   "realisateurs": [
-    "Ti West"
-   ],
-   "acteurs": [
-    "Johnny Depp",
-    "Rupert Grint",
-    "Daisy Ridley",
-    "Sam Claflin",
-    "Ian McKellen",
-    "Andrea Riseborough"
-   ],
-   "synopsis": "Pour changer son futur, Scrooge va revivre son passé."
-  },
   "1000039483": {
    "titre": "Il faut brûler Maman",
    "titre_original": "Il faut brûler Maman",
@@ -160,27 +141,6 @@
     "Mariana Di Girólamo"
    ],
    "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
-  },
-  "312529": {
-   "titre": "Billie, à la croisée des mondes",
-   "titre_original": "Disney's Hexed",
-   "affiche": "https://all.web.img.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-   "genres": "Animation, Famille, Fantastique, Aventure, Comédie",
-   "duree_min": 106,
-   "realisateurs": [
-    "Fawn Veerasunthorn",
-    "Jason Hand",
-    "Josie Trinidad"
-   ],
-   "acteurs": [
-    "Chloé Jouannet",
-    "Valérie Siclay",
-    "Jodie Foster",
-    "Jeremy Ferrari",
-    "Nathalie Kanoui",
-    "Franck Vincent"
-   ],
-   "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
   },
   "316136": {
    "titre": "Camembert",
@@ -378,19 +338,6 @@
    ],
    "synopsis": "Dans un village de pêcheurs, un bateau apparaît mystérieusement dans le vieux port. La Rose de Nevada, perdue en mer avec tous ses hommes il y a 30 ans, est de retour. Pour les quelques personnes qui s'en souviennent, c'est un signe. La Rose of Nevada doit reprendre la mer, peut-être qu'alors la chance du village dévasté tournera. Nick accepte un emploi à bord du bateau pour tenter de subvenir aux besoins de sa famille. À ses côtés, Liam, nouvellement arrivé, se joint à l'équipage, afin d'échapper à son passé. Ils prennent la mer et, après un voyage réussi, rentrent au port. Mais quelque chose ne va pas. Ils ont remonté le temps et les villageois les accueillent comme s'ils étaient l'équipage d'origine."
   },
-  "bd-clayface": {
-   "titre": "Clayface",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Horreur",
-   "duree_min": 108,
-   "realisateurs": [
-    "James Watkins"
-   ],
-   "acteurs": [],
-   "synopsis": "CLAYFACE raconte la terrifiante descente aux enfers d’un acteur prometteur d’Hollywood devenu un monstre animé par la vengeance. Une histoire intense qui explore la perte d’identité et d’humanité, les ravages de l’amour toxique et la face sombre de l’ambition scientifique",
-   "bande_annonce": "https://youtu.be/C3HH7_FQlRY?si=PBFq2glwb984Nizp"
-  },
   "bd-gros-corps-en-mele": {
    "titre": "Gros corps en mele",
    "titre_original": null,
@@ -401,17 +348,6 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=GjkTEZHcdz8"
-  },
-  "bd-godzilla": {
-   "titre": "Godzilla",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 135,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://youtu.be/UrKLwdyAU5Q?si=kdcW539F6jMKRmQD"
   },
   "bd-oreille": {
    "titre": "Oreille",
@@ -528,89 +464,66 @@
     "Mckenna Grace"
    ],
    "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène."
+  },
+  "ga-189": {
+   "titre": "Mystik",
+   "titre_original": "Mystik",
+   "affiche": "https://cinegrandangle.fr/img/w780/l5hoFvnByeeZqyJaI8F8jvG56jO.jpg",
+   "genres": "Comédie, Romance",
+   "duree_min": 86,
+   "realisateurs": [
+    "Raphaël Quenard"
+   ],
+   "acteurs": [
+    "Raphaël Quenard",
+    "François Cluzet",
+    "Hakim Jemili",
+    "Emmanuelle Bercot",
+    "Magalie Lépine-Blondeau"
+   ],
+   "synopsis": "Lionel, unique policier municipal d’un petit village, est un homme simple, doux, un peu à côté. Moqué par les siens, ignoré par les femmes, il rêve d'être aimé pour ce qu’il est. Lorsqu’Angèle, son amour d’enfance devenue journaliste star, revient au village pour une soirée d’hommage, Lionel croit à une renaissance. Le temps d’une nuit, ils s’aiment. Mais dès le lendemain, elle s’éloigne. Pour la retenir, Lionel kidnappe Mystik, le chat vedette d’Angèle; mais à force de s’attacher à l’animal, il devra choisir entre nourrir son mensonge ou apprendre, enfin, à s’aimer lui-même..."
+  },
+  "1000004528": {
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "titre_original": "The Hunger Games: Sunrise On The Reaping",
+   "affiche": "https://all.web.img.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
+   "genres": "Action, Aventure, Drame, Science fiction",
+   "duree_min": 158,
+   "realisateurs": [
+    "Francis Lawrence"
+   ],
+   "acteurs": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace",
+    "Jesse Plemons",
+    "Ralph Fiennes",
+    "Glenn Close"
+   ],
+   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
+  },
+  "1000026607": {
+   "titre": "Mystik",
+   "titre_original": "Mystik",
+   "affiche": "https://all.web.img.acsta.net/img/4a/39/4a3994a03e2e35c28deccc76f826d3e1.jpg",
+   "genres": "Comédie, Romance",
+   "duree_min": null,
+   "realisateurs": [
+    "Azedine Kasri",
+    "Raphaël Quenard"
+   ],
+   "acteurs": [
+    "Raphaël Quenard",
+    "François Cluzet",
+    "Magalie Lépine Blondeau",
+    "Hakim Jemili",
+    "Emmanuelle Bercot",
+    "Matthias Quiviger"
+   ],
+   "synopsis": "Lionel est policier municipal à Casseneuil, petit village du Lot-et-Garonne. Moqué par les siens, il rêve d’être aimé pour ce qu’il est. Lorsque son amour d'enfance Angèle, devenue star d’une émission de télévision qu’elle anime avec son chat Mystik, revient pour une soirée en son hommage, Lionel retombe amoureux. Pour gagner du temps afin de la séduire, Lionel s'embarque dans un projet aventureux : kidnapper Mystik."
   }
  },
  "seances": [
-  {
-   "date": "2026-11-28",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "1000020311",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-193",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-198",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-clayface",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-11-28",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-godzilla",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-11-28",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-186",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-199",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000004190",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000034007",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
   {
    "date": "2026-11-29",
    "time": "16:00",
@@ -896,6 +809,71 @@
    "time": "20:30",
    "cinema": "P1051",
    "movie": "ga-203",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "16:30",
+   "cinema": "P1039",
+   "movie": "1000026607",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "313265",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:15",
+   "cinema": "P1051",
+   "movie": "ga-189",
+   "version": "VF",
+   "screen": "Salle 1",
+   "evenement": "Avant Première"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-197",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000004190",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000004528",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-199",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-200",
    "version": "VF",
    "screen": "Salle 1"
   }
