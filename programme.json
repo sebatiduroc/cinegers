@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-11-29T14:39+01:00",
- "du": "2026-11-29",
- "au": "2026-12-05",
+ "genere_le": "2026-11-30T16:56+01:00",
+ "du": "2026-11-30",
+ "au": "2026-12-06",
  "cinemas": [
   {
    "id": "P1039",
@@ -29,24 +29,6 @@
   }
  ],
  "films": {
-  "1000012316": {
-   "titre": "Le Mystère Lucy Lost",
-   "titre_original": "Le Mystère Lucy Lost",
-   "affiche": "https://all.web.img.acsta.net/img/37/8b/378b27edb6f6e4af9118a32aa23bce23.jpg",
-   "genres": "Animation, Famille, Aventure",
-   "duree_min": 89,
-   "realisateurs": [
-    "Olivier Clert"
-   ],
-   "acteurs": [
-    "Charlie Rosenzweig",
-    "Zach Valentin-Dattas",
-    "Jessica Monceau",
-    "Quentin Faure",
-    "Keanu Peyran"
-   ],
-   "synopsis": "Lucy vit avec sa famille dans un village sur une petite île isolée. Ses dons extraordinaires suscitent le rejet des habitants. Lorsqu'elle rencontre Milly - une petite fille qu'elle seule peut voir - Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs."
-  },
   "1000020311": {
    "titre": "Moulin",
    "titre_original": "Moulin",
@@ -321,23 +303,6 @@
    ],
    "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur."
   },
-  "1000019577": {
-   "titre": "Rose Of Nevada",
-   "titre_original": "Rose Of Nevada",
-   "affiche": "https://all.web.img.acsta.net/img/8b/e4/8be402f56c93dc5ef1ef7c92ca84bd35.jpg",
-   "genres": "Drame",
-   "duree_min": 114,
-   "realisateurs": [
-    "Mark Jenkin"
-   ],
-   "acteurs": [
-    "George MacKay",
-    "Callum Turner",
-    "Francis Magee",
-    "Edward Rowe"
-   ],
-   "synopsis": "Dans un village de pêcheurs, un bateau apparaît mystérieusement dans le vieux port. La Rose de Nevada, perdue en mer avec tous ses hommes il y a 30 ans, est de retour. Pour les quelques personnes qui s'en souviennent, c'est un signe. La Rose of Nevada doit reprendre la mer, peut-être qu'alors la chance du village dévasté tournera. Nick accepte un emploi à bord du bateau pour tenter de subvenir aux besoins de sa famille. À ses côtés, Liam, nouvellement arrivé, se joint à l'équipage, afin d'échapper à son passé. Ils prennent la mer et, après un voyage réussi, rentrent au port. Mais quelque chose ne va pas. Ils ont remonté le temps et les villageois les accueillent comme s'ils étaient l'équipage d'origine."
-  },
   "bd-gros-corps-en-mele": {
    "titre": "Gros corps en mele",
    "titre_original": null,
@@ -521,81 +486,50 @@
     "Matthias Quiviger"
    ],
    "synopsis": "Lionel est policier municipal à Casseneuil, petit village du Lot-et-Garonne. Moqué par les siens, il rêve d’être aimé pour ce qu’il est. Lorsque son amour d'enfance Angèle, devenue star d’une émission de télévision qu’elle anime avec son chat Mystik, revient pour une soirée en son hommage, Lionel retombe amoureux. Pour gagner du temps afin de la séduire, Lionel s'embarque dans un projet aventureux : kidnapper Mystik."
+  },
+  "1000024810": {
+   "titre": "La Bola Negra",
+   "titre_original": "La Bola Negra",
+   "affiche": "https://all.web.img.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
+   "genres": "Drame",
+   "duree_min": 160,
+   "realisateurs": [
+    "Javier Calvo",
+    "Javier Ambrossi"
+   ],
+   "acteurs": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Penélope Cruz",
+    "Lola Dueñas"
+   ],
+   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+  },
+  "312529": {
+   "titre": "Billie, à la croisée des mondes",
+   "titre_original": "Disney's Hexed",
+   "affiche": "https://all.web.img.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
+   "genres": "Animation, Famille, Fantastique, Aventure, Comédie",
+   "duree_min": 106,
+   "realisateurs": [
+    "Fawn Veerasunthorn",
+    "Jason Hand",
+    "Josie Trinidad"
+   ],
+   "acteurs": [
+    "Chloé Jouannet",
+    "Valérie Siclay",
+    "Jodie Foster",
+    "Jeremy Ferrari",
+    "Nathalie Kanoui",
+    "Franck Vincent"
+   ],
+   "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
   }
  },
  "seances": [
-  {
-   "date": "2026-11-29",
-   "time": "16:00",
-   "cinema": "BDL",
-   "movie": "bd-oreille",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-11-29",
-   "time": "16:00",
-   "cinema": "P1042",
-   "movie": "316136",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:30",
-   "cinema": "P1039",
-   "movie": "1000012316",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:30",
-   "cinema": "P1039",
-   "movie": "1000019577",
-   "version": "VOSTFR",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-197",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-200",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "18:30",
-   "cinema": "BDL",
-   "movie": "1000031925",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-11-29",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "298024",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "316136",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
   {
    "date": "2026-11-30",
    "time": "15:30",
@@ -876,6 +810,62 @@
    "movie": "ga-200",
    "version": "VF",
    "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "1000024810",
+   "version": "VOSTFR",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "312529",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "cinema": "P1042",
+   "movie": "1000031925",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-196",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-201",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:30",
+   "cinema": "P1039",
+   "movie": "1000027620",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:30",
+   "cinema": "P1039",
+   "movie": "316136",
+   "version": "VF",
+   "screen": "SALLE 1"
   }
  ],
  "erreurs": []
