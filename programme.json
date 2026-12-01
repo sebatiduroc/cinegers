@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-11-30T16:56+01:00",
- "du": "2026-11-30",
- "au": "2026-12-06",
+ "genere_le": "2026-12-01T23:57+01:00",
+ "du": "2026-12-01",
+ "au": "2026-12-07",
  "cinemas": [
   {
    "id": "P1039",
@@ -144,26 +144,6 @@
    ],
    "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
   },
-  "322884": {
-   "titre": "Wicker",
-   "titre_original": "Wicker",
-   "affiche": "https://all.web.img.acsta.net/img/ab/60/ab608b1c170d26c4f05010e93cdcb0ac.jpg",
-   "genres": "Romance, Drame, Fantastique, Comédie",
-   "duree_min": 105,
-   "realisateurs": [
-    "Alex Huston Fischer",
-    "Eleanor Wilson"
-   ],
-   "acteurs": [
-    "Olivia Colman",
-    "Alexander Skarsgård",
-    "Peter Dinklage",
-    "Elizabeth Debicki",
-    "Marli Siu",
-    "Nabhaan Rizwan"
-   ],
-   "synopsis": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle découvre un désir insoupçonné et, peu à peu, s’éprend véritablement de lui. Mais bientôt, son étrange mari attise les convoitises, la jalousie et les fantasmes des villageois, faisant vaciller les certitudes d’une communauté jusque-là bien ordonnée."
-  },
   "ga-186": {
    "titre": "Moulin",
    "titre_original": "Moulin",
@@ -302,41 +282,6 @@
     "Ian McKellen"
    ],
    "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur."
-  },
-  "bd-gros-corps-en-mele": {
-   "titre": "Gros corps en mele",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 52,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=GjkTEZHcdz8"
-  },
-  "bd-oreille": {
-   "titre": "Oreille",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 111,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://youtu.be/nZDFeD3wQNY?si=Om1-uPtgyepCHIH_"
-  },
-  "bd-peking-opera-blues": {
-   "titre": "Peking Opera Blues",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Action",
-   "duree_min": 104,
-   "realisateurs": [
-    "Tsui Hark"
-   ],
-   "acteurs": [],
-   "synopsis": "Peu de temps après l’instauration de la République de Chine, le pays est soumis à un contrôle militaire, et disputé par différents groupes. Tsao Wan est la fille d’un seigneur de guerre, mais elle appartient secrètement à un groupe de révolutionnaires.",
-   "bande_annonce": "https://youtu.be/wQbp5ZGd-B8?si=kr-0k7dF-s4EJpl5"
   },
   "1000027620": {
    "titre": "Un bon petit soldat",
@@ -527,97 +472,136 @@
     "Franck Vincent"
    ],
    "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
+  },
+  "ga-204": {
+   "titre": "Trafic",
+   "titre_original": "Trafic",
+   "affiche": "https://cinegrandangle.fr/img/w780/wWE4Hy7zoOVOVJpKSaNAzYTHqLy.jpg",
+   "genres": "Comédie",
+   "duree_min": 92,
+   "realisateurs": [
+    "Jacques Tati"
+   ],
+   "acteurs": [
+    "Jacques Tati",
+    "Tony Knepper",
+    "Maria Kimberly",
+    "Marcel Fraval",
+    "Honoré Bostel"
+   ],
+   "synopsis": "Dessinateur chez Altra, une petite entreprise parisienne en pleine expansion, monsieur Hulot a inventé une voiture de camping révolutionnaire, équipée d'une tente et de multiples gadgets. Ses employeurs tiennent absolument à présenter cette merveille d'ingéniosité au Salon de l'automobile qui se tiendra bientôt à Amsterdam. Après avoir chargé le prototype sur un camion, monsieur Hulot prend la direction des Pays-Bas, accompagné d'une attachée de presse. Dès la sortie de Paris, le convoi s'engage sur une autoroute surchargée. Embouteillages, crevaison, panne d'essence, accident, contrôle des douanes : la fatalité n'épargnera rien au génial inventeur..."
+  },
+  "ga-205": {
+   "titre": "Un bon petit soldat",
+   "titre_original": "Un bon petit soldat",
+   "affiche": "https://cinegrandangle.fr/img/w780/8PbPm4pnl6uepMQHaJLQYP1d8tj.jpg",
+   "genres": "Drame",
+   "duree_min": 102,
+   "realisateurs": [
+    "Stéphane Brizé"
+   ],
+   "acteurs": [
+    "Alba Rohrwacher",
+    "Vincent Lindon",
+    "Sharif Andoura",
+    "David Talbot",
+    "Adrien Bobinet"
+   ],
+   "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
+  },
+  "bd-il-faut-bruler-maman": {
+   "titre": "Il Faut Bruler Maman",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Comédie",
+   "duree_min": 81,
+   "realisateurs": [
+    "Albert Dupontel"
+   ],
+   "acteurs": [],
+   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
+   "bande_annonce": "https://youtu.be/-Zfcbsn9NW8?si=8IyMsrHGQwuxcAXh"
+  },
+  "bd-l-age-d-or": {
+   "titre": "L'Âge d'Or",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Drame",
+   "duree_min": 113,
+   "realisateurs": [
+    "Bérenger Thouin"
+   ],
+   "acteurs": [],
+   "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse.",
+   "bande_annonce": "https://youtu.be/SyRKg_jaJoc?si=i2Wjwq4um4O_8Oil"
+  },
+  "bd-une-aube-nouvelle": {
+   "titre": "Une Aube Nouvelle",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Animation",
+   "duree_min": 111,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": "Depuis quatre ans, Keitaro s’est enfermé dans cette usine désaffectée, où il fabrique seul des feux d’artifice. Il est obsédé par le mystère du shuhari, un feu d’artifice fantôme censé représenter l’univers, que son père avait créé juste avant de disparaître.",
+   "bande_annonce": "https://www.youtube.com/watch?v=CKozWviY8TU"
+  },
+  "bd-evt-diffusion-de-court-metrage": {
+   "titre": "Diffusion de court-metrage",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": null,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null
+  },
+  "bd-evt-spectacle-de-lecture-musicale": {
+   "titre": "Spectacle de lecture musicale",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": null,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null
+  },
+  "bd-le-merveilleux-hiver-de-tom-le-chat": {
+   "titre": "Le Merveilleux Hiver de Tom le Chat",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Animation",
+   "duree_min": 62,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! SAMEDI 5 DECEMBRE SAMEDI 5 DECEMBRE",
+   "bande_annonce": "https://www.youtube.com/watch?v=_rOycSq4ljE"
+  },
+  "bd-karma": {
+   "titre": "Karma",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Thriller",
+   "duree_min": 140,
+   "realisateurs": [
+    "Guillaume Canet"
+   ],
+   "acteurs": [],
+   "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement…",
+   "bande_annonce": "https://youtu.be/yMH9yfvhPg0?si=71MDRcq5fAh4jt41"
+  },
+  "bd-evt-duree": {
+   "titre": "Durée : ?",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": null,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null
   }
  },
  "seances": [
-  {
-   "date": "2026-11-30",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "298024",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-gros-corps-en-mele",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-11-30",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000039483",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "322884",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-peking-opera-blues",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:30",
-   "cinema": "P1042",
-   "movie": "1000039483",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-196",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-199",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:30",
-   "cinema": "BDL",
-   "movie": "1000031925",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-oreille",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-01",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "298024",
-   "version": "VOSTFR",
-   "screen": null
-  },
   {
    "date": "2026-12-01",
    "time": "20:30",
@@ -652,11 +636,35 @@
   },
   {
    "date": "2026-12-02",
+   "time": "15:30",
+   "cinema": "BDL",
+   "movie": "298024",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-02",
    "time": "16:30",
    "cinema": "P1042",
    "movie": "313265",
    "version": "VF",
    "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "ga-200",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2026-12-02",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-il-faut-bruler-maman",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-02",
@@ -716,6 +724,22 @@
   },
   {
    "date": "2026-12-04",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-il-faut-bruler-maman",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-l-age-d-or",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-04",
    "time": "20:30",
    "cinema": "P1039",
    "movie": "1000004190",
@@ -757,6 +781,14 @@
   {
    "date": "2026-12-05",
    "time": "17:00",
+   "cinema": "BDL",
+   "movie": "bd-une-aube-nouvelle",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:00",
    "cinema": "P1039",
    "movie": "313265",
    "version": "VF",
@@ -778,6 +810,22 @@
    "movie": "ga-197",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-evt-diffusion-de-court-metrage",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-05",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-evt-spectacle-de-lecture-musicale",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-05",
@@ -810,6 +858,14 @@
    "movie": "ga-200",
    "version": "VF",
    "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "cinema": "BDL",
+   "movie": "bd-le-merveilleux-hiver-de-tom-le-chat",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-06",
@@ -853,6 +909,14 @@
   },
   {
    "date": "2026-12-06",
+   "time": "18:30",
+   "cinema": "BDL",
+   "movie": "ga-200",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-06",
    "time": "19:30",
    "cinema": "P1039",
    "movie": "1000027620",
@@ -866,6 +930,78 @@
    "movie": "316136",
    "version": "VF",
    "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-karma",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:30",
+   "cinema": "BDL",
+   "movie": "298024",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-07",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-l-age-d-or",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-07",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "1000020311",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "312529",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "20:00",
+   "cinema": "P1042",
+   "movie": "1000027620",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-evt-duree",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-07",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-204",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-205",
+   "version": "VF",
+   "screen": "Salle 1"
   }
  ],
  "erreurs": []
