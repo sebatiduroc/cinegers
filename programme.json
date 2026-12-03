@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-01T23:57+01:00",
- "du": "2026-12-01",
- "au": "2026-12-07",
+ "genere_le": "2026-12-03T05:05+01:00",
+ "du": "2026-12-03",
+ "au": "2026-12-09",
  "cinemas": [
   {
    "id": "P1039",
@@ -86,25 +86,6 @@
    ],
    "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
   },
-  "1000040172": {
-   "titre": "15/18",
-   "titre_original": "15/18",
-   "affiche": "https://all.web.img.acsta.net/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
-   "genres": "Drame",
-   "duree_min": 104,
-   "realisateurs": [
-    "Cédric Kahn"
-   ],
-   "acteurs": [
-    "Zoé Monpart",
-    "Malou Khebizi",
-    "Kenji Peyran",
-    "Raphaël Besson",
-    "Patience Munchenbach",
-    "Ahleme Sahraoui"
-   ],
-   "synopsis": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André… tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser."
-  },
   "298024": {
    "titre": "Wild Horse Nine",
    "titre_original": "Wild Horse Nine",
@@ -162,24 +143,6 @@
    ],
    "synopsis": "Jean Moulin est parachuté en France occupée pour unifier les réseaux de la Résistance, sous l’égide du général de Gaulle. Malgré ses efforts pour rester dans l’ombre, Moulin est trahi puis livré à la Gestapo à Lyon, dirigée par l’impitoyable Klaus Barbie. Torturé sans relâche, il ne cède jamais. Sa détermination silencieuse contribuera à galvaniser les forces de la Résistance et à faire naître un nouvel esprit de combat et de liberté en France…"
   },
-  "ga-193": {
-   "titre": "Camembert",
-   "titre_original": "Camembert",
-   "affiche": "https://cinegrandangle.fr/img/w780/jJECyLZIHUZxQbC1VowuURFs2Kl.jpg",
-   "genres": "Comédie",
-   "duree_min": 85,
-   "realisateurs": [
-    "Matthieu Rumani"
-   ],
-   "acteurs": [
-    "Kristin Scott Thomas",
-    "Alex Lutz",
-    "Pascale Arbillot",
-    "Bernard Le Coq",
-    "Guillermo Guiz"
-   ],
-   "synopsis": "Lors du dîner du réveillon chez les Roussel, Stan rencontre pour la première fois la grande famille bourgeoise de sa petite amie, Cléo. Tout semble parfait… jusqu’à ce que le groupe décide de lancer une partie de Trivial Pursuit. Face à ces érudits surentraînés, Stan sait qu’il n’a aucune chance. Mais France, sa belle-mère autoritaire, ne lui laisse pas le choix. Après tout, ce n’est \"qu’un jeu \"…"
-  },
   "ga-196": {
    "titre": "Demain, je tombe amoureux",
    "titre_original": "Demain, je tombe amoureux",
@@ -215,18 +178,6 @@
     "Tracey Ullman"
    ],
    "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…"
-  },
-  "ga-198": {
-   "titre": "Ma toute petite école",
-   "titre_original": "Ma toute petite école",
-   "affiche": "https://cinegrandangle.fr/img/w780/qas5WYtUfC9Wr9Q36wZrlYQPfoP.jpg",
-   "genres": "Documentaire",
-   "duree_min": 88,
-   "realisateurs": [
-    "Pascal Plisson"
-   ],
-   "acteurs": [],
-   "synopsis": "Nichée à 1 600 mètres d’altitude dans le minuscule hameau de La Gurraz (35 habitants), en Haute Tarentaise, se trouve la plus petite école de France : huit élèves, de la maternelle au CM2, un seul lieu de savoir et de vie. Le film s’invite dans la vie de ces enfants, de leur unique enseignante et de leurs familles qui, chaque année, font face à la même question : faute d’un nombre suffisant d’élèves, l’école fermera-t-elle ?"
   },
   "ga-199": {
    "titre": "Il faut brûler maman",
@@ -599,89 +550,105 @@
    "realisateurs": [],
    "acteurs": [],
    "synopsis": null
+  },
+  "ga-206": {
+   "titre": "Sorda",
+   "titre_original": "Sorda",
+   "affiche": "https://cinegrandangle.fr/img/w780/sWK3iTK4LrJe2pVs1oQXW28ruAY.jpg",
+   "genres": "Drame",
+   "duree_min": 99,
+   "realisateurs": [
+    "Eva Libertad"
+   ],
+   "acteurs": [
+    "Miriam Garlo",
+    "Álvaro Cervantes",
+    "Elena Irureta",
+    "Joaquín Notario",
+    "Daniela Saura Pérez"
+   ],
+   "synopsis": "Angela et Hector forment un couple heureux, malgré la surdité d’Angela. Son compagnon ayant appris la langue des signes et elle à lire sur les lèvres, ils vivent cette différence le plus simplement possible. Mais sa grossesse pourrait bien tout changer..."
+  },
+  "ga-207": {
+   "titre": "Ce qui nous mène à toi",
+   "titre_original": "Ce qui nous mène à toi",
+   "affiche": "https://cinegrandangle.fr/img/w780/haUbAmN1P3VnnXtE2KtWWZ06gjp.jpg",
+   "genres": "Drame",
+   "duree_min": 96,
+   "realisateurs": [
+    "Khalil Cherti"
+   ],
+   "acteurs": [
+    "Nina Meurisse",
+    "Sofian Khammes",
+    "Maria de Medeiros",
+    "Aurélia Petit",
+    "Claire Dumas"
+   ],
+   "synopsis": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est infertile. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…"
+  },
+  "1000041096": {
+   "titre": "Le Noël d'Ernest et Célestine",
+   "titre_original": "Le Noël d'Ernest et Célestine",
+   "affiche": "https://all.web.img.acsta.net/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+   "genres": "Animation, Famille, Aventure, Comédie",
+   "duree_min": 71,
+   "realisateurs": [
+    "Aurélie Raphaël"
+   ],
+   "acteurs": [],
+   "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
+  },
+  "1000047512": {
+   "titre": "Petite Casbah",
+   "titre_original": "Petite Casbah",
+   "affiche": "https://all.web.img.acsta.net/img/17/54/17541c911a486e7b1a8a08911805be6e.jpg",
+   "genres": "Animation, Famille",
+   "duree_min": 84,
+   "realisateurs": [
+    "Antoine Colomb"
+   ],
+   "acteurs": [
+    "Alicia Hava",
+    "Céline Ronte",
+    "Magali Rosenzweig",
+    "Alice Orsat",
+    "Mathilde Carmes"
+   ],
+   "synopsis": "Algérie, juin 1955. Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger. Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête."
+  },
+  "2614": {
+   "titre": "Mon oncle",
+   "titre_original": "Mon oncle",
+   "affiche": "https://all.web.img.acsta.net/img/3a/36/3a36ea2b9550756306bcb9bd9db5629d.jpg",
+   "genres": "Comédie",
+   "duree_min": 116,
+   "realisateurs": [
+    "Jacques Tati"
+   ],
+   "acteurs": [
+    "Jacques Tati",
+    "Jean-Pierre Zola",
+    "Adrienne Servantie",
+    "Alain Becourt",
+    "Lucien Fregis",
+    "Dominique Marie"
+   ],
+   "synopsis": "Le petit Gérard aime passer du temps avec son oncle, M. Hulot, un personnage rêveur et bohème qui habite un quartier populaire et joyeux de la banlieue parisienne. Ses parents, M. et Mme Arpel, résident quant à eux dans une villa moderne et luxueuse, où ils mènent une existence monotone et aseptisée. Un jour que Gérard rentre d’une énième virée avec son oncle, M. Arpel prend la décision d’éloigner son fils de M. Hulot. Il tente alors de lui trouver un travail dans son usine de plastique, tandis que sa femme lui organise un rendez-vous galant avec l’une de leurs voisines…"
+  },
+  "bd-1518": {
+   "titre": "1518",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": 104,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null,
+   "bande_annonce": "https://youtu.be/xfBIHypHwCI?si=CjZPl6OKD48eumYg"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-01",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000004190",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000040172",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-193",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-198",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "298024",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:30",
-   "cinema": "P1042",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "ga-200",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-02",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-il-faut-bruler-maman",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-02",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000027620",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000039483",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
   {
    "date": "2026-12-03",
    "time": "17:30",
@@ -1002,6 +969,118 @@
    "movie": "ga-205",
    "version": "VF",
    "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:30",
+   "cinema": "BDL",
+   "movie": "ga-200",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-le-merveilleux-hiver-de-tom-le-chat",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-1518",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000004528",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000039483",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-196",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-197",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "312529",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:30",
+   "cinema": "P1039",
+   "movie": "1000041096",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:30",
+   "cinema": "P1042",
+   "movie": "1000047512",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000027620",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "2614",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-206",
+   "version": "VOSTFR",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-207",
+   "version": "VF",
+   "screen": "Salle 2"
   }
  ],
  "erreurs": []
