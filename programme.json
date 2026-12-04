@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-03T05:05+01:00",
- "du": "2026-12-03",
- "au": "2026-12-09",
+ "genere_le": "2026-12-04T06:26+01:00",
+ "du": "2026-12-04",
+ "au": "2026-12-10",
  "cinemas": [
   {
    "id": "P1039",
@@ -124,24 +124,6 @@
     "Anaïde Rozam"
    ],
    "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
-  },
-  "ga-186": {
-   "titre": "Moulin",
-   "titre_original": "Moulin",
-   "affiche": "https://cinegrandangle.fr/img/w780/niEnEAPjqc2Mey6IiVPtBun45ZV.jpg",
-   "genres": "Histoire, Drame, Guerre",
-   "duree_min": 130,
-   "realisateurs": [
-    "Lászlo Nemes"
-   ],
-   "acteurs": [
-    "Gilles Lellouche",
-    "Lars Eidinger",
-    "Louise Bourgoin",
-    "Marcin Czarnik",
-    "Max Warburton"
-   ],
-   "synopsis": "Jean Moulin est parachuté en France occupée pour unifier les réseaux de la Résistance, sous l’égide du général de Gaulle. Malgré ses efforts pour rester dans l’ombre, Moulin est trahi puis livré à la Gestapo à Lyon, dirigée par l’impitoyable Klaus Barbie. Torturé sans relâche, il ne cède jamais. Sa détermination silencieuse contribuera à galvaniser les forces de la Résistance et à faire naître un nouvel esprit de combat et de liberté en France…"
   },
   "ga-196": {
    "titre": "Demain, je tombe amoureux",
@@ -646,49 +628,66 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://youtu.be/xfBIHypHwCI?si=CjZPl6OKD48eumYg"
+  },
+  "1000014559": {
+   "titre": "Paper Tiger",
+   "titre_original": "Paper Tiger",
+   "affiche": "https://all.web.img.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+   "genres": "Thriller, Policier, Drame",
+   "duree_min": 114,
+   "realisateurs": [
+    "James Gray"
+   ],
+   "acteurs": [
+    "Adam Driver",
+    "Scarlett Johansson",
+    "Miles Teller",
+    "Rosslyn Luke",
+    "Michael Alix",
+    "Holden Goodman"
+   ],
+   "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+  },
+  "1000018371": {
+   "titre": "Changer l'eau des fleurs",
+   "titre_original": "Changer l'eau des fleurs",
+   "affiche": "https://all.web.img.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
+   "genres": "Drame",
+   "duree_min": 138,
+   "realisateurs": [
+    "Jean-Pierre Jeunet"
+   ],
+   "acteurs": [
+    "Leïla Bekhti",
+    "Matthias Schoenaerts",
+    "Melvil Poupaud",
+    "Anouk Grinberg",
+    "Sergio Castellitto",
+    "Alban Lenoir"
+   ],
+   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  },
+  "1000030383": {
+   "titre": "Le Roi du Game",
+   "titre_original": "Le Roi du Game",
+   "affiche": "https://all.web.img.acsta.net/img/21/11/211184243b4ab7c37127ace9ced2e939.jpg",
+   "genres": "Comédie",
+   "duree_min": 88,
+   "realisateurs": [
+    "Eric Judor"
+   ],
+   "acteurs": [
+    "Eric Judor",
+    "Alexandra Lamy",
+    "Hafid F. Benamar",
+    "Marc Labreche",
+    "Liona Bordonaro",
+    "Abel Rozé"
+   ],
+   "synopsis": "Alexandre est prêt à tout pour renouer avec sa fille. Quitte à infiltrer une équipe de bras cassés dans un univers de jeu médiéval-fantastique. Cette quête improbable pourrait bien le ramener à ses propres rêves oubliés..."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-03",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-186",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-201",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "20:00",
-   "cinema": "P1042",
-   "movie": "1000004190",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000020311",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "298024",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
   {
    "date": "2026-12-04",
    "time": "18:00",
@@ -1081,6 +1080,54 @@
    "movie": "ga-207",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:00",
+   "cinema": "P1042",
+   "movie": "1000039483",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-201",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-205",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:00",
+   "cinema": "P1042",
+   "movie": "1000030383",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000014559",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 1"
   }
  ],
  "erreurs": []
