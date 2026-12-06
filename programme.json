@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-05T14:36+01:00",
- "du": "2026-12-05",
- "au": "2026-12-11",
+ "genere_le": "2026-12-06T14:48+01:00",
+ "du": "2026-12-06",
+ "au": "2026-12-12",
  "cinemas": [
   {
    "id": "P1039",
@@ -161,43 +161,6 @@
    ],
    "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…"
   },
-  "ga-199": {
-   "titre": "Il faut brûler maman",
-   "titre_original": "Il faut brûler maman",
-   "affiche": "https://cinegrandangle.fr/img/w780/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
-   "genres": "Comédie, Drame",
-   "duree_min": 95,
-   "realisateurs": [
-    "Albert Dupontel"
-   ],
-   "acteurs": [
-    "Louise Coldefy",
-    "Julia Piaton",
-    "Artus",
-    "Albert Dupontel",
-    "Denis Podalydès"
-   ],
-   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes.  Comment s’accorder pour brûler maman ?"
-  },
-  "1000004190": {
-   "titre": "Demain je tombe amoureux",
-   "titre_original": "Demain je tombe amoureux",
-   "affiche": "https://all.web.img.acsta.net/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
-   "genres": "Comédie",
-   "duree_min": 107,
-   "realisateurs": [
-    "Martin Provost"
-   ],
-   "acteurs": [
-    "Fabrice Luchini",
-    "Emmanuelle Devos",
-    "Chiara Mastroianni",
-    "Carole Bouquet",
-    "Hélène Alexandridis",
-    "Evelyne Istria"
-   ],
-   "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
-  },
   "ga-200": {
    "titre": "Scrooge",
    "titre_original": "Ebenezer",
@@ -272,24 +235,6 @@
    ],
    "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village."
   },
-  "ga-189": {
-   "titre": "Mystik",
-   "titre_original": "Mystik",
-   "affiche": "https://cinegrandangle.fr/img/w780/l5hoFvnByeeZqyJaI8F8jvG56jO.jpg",
-   "genres": "Comédie, Romance",
-   "duree_min": 86,
-   "realisateurs": [
-    "Raphaël Quenard"
-   ],
-   "acteurs": [
-    "Raphaël Quenard",
-    "François Cluzet",
-    "Hakim Jemili",
-    "Emmanuelle Bercot",
-    "Magalie Lépine-Blondeau"
-   ],
-   "synopsis": "Lionel, unique policier municipal d’un petit village, est un homme simple, doux, un peu à côté. Moqué par les siens, ignoré par les femmes, il rêve d'être aimé pour ce qu’il est. Lorsqu’Angèle, son amour d’enfance devenue journaliste star, revient au village pour une soirée d’hommage, Lionel croit à une renaissance. Le temps d’une nuit, ils s’aiment. Mais dès le lendemain, elle s’éloigne. Pour la retenir, Lionel kidnappe Mystik, le chat vedette d’Angèle; mais à force de s’attacher à l’animal, il devra choisir entre nourrir son mensonge ou apprendre, enfin, à s’aimer lui-même..."
-  },
   "1000004528": {
    "titre": "Hunger Games : Lever de soleil sur la moisson",
    "titre_original": "The Hunger Games: Sunrise On The Reaping",
@@ -308,26 +253,6 @@
     "Glenn Close"
    ],
    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
-  },
-  "1000026607": {
-   "titre": "Mystik",
-   "titre_original": "Mystik",
-   "affiche": "https://all.web.img.acsta.net/img/4a/39/4a3994a03e2e35c28deccc76f826d3e1.jpg",
-   "genres": "Comédie, Romance",
-   "duree_min": null,
-   "realisateurs": [
-    "Azedine Kasri",
-    "Raphaël Quenard"
-   ],
-   "acteurs": [
-    "Raphaël Quenard",
-    "François Cluzet",
-    "Magalie Lépine Blondeau",
-    "Hakim Jemili",
-    "Emmanuelle Bercot",
-    "Matthias Quiviger"
-   ],
-   "synopsis": "Lionel est policier municipal à Casseneuil, petit village du Lot-et-Garonne. Moqué par les siens, il rêve d’être aimé pour ce qu’il est. Lorsque son amour d'enfance Angèle, devenue star d’une émission de télévision qu’elle anime avec son chat Mystik, revient pour une soirée en son hommage, Lionel retombe amoureux. Pour gagner du temps afin de la séduire, Lionel s'embarque dans un projet aventureux : kidnapper Mystik."
   },
   "1000024810": {
    "titre": "La Bola Negra",
@@ -418,37 +343,6 @@
    "acteurs": [],
    "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse.",
    "bande_annonce": "https://youtu.be/SyRKg_jaJoc?si=i2Wjwq4um4O_8Oil"
-  },
-  "bd-une-aube-nouvelle": {
-   "titre": "Une Aube Nouvelle",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Animation",
-   "duree_min": 111,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": "Depuis quatre ans, Keitaro s’est enfermé dans cette usine désaffectée, où il fabrique seul des feux d’artifice. Il est obsédé par le mystère du shuhari, un feu d’artifice fantôme censé représenter l’univers, que son père avait créé juste avant de disparaître.",
-   "bande_annonce": "https://www.youtube.com/watch?v=CKozWviY8TU"
-  },
-  "bd-evt-diffusion-de-court-metrage": {
-   "titre": "Diffusion de court-metrage",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": null,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null
-  },
-  "bd-evt-spectacle-de-lecture-musicale": {
-   "titre": "Spectacle de lecture musicale",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": null,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null
   },
   "bd-le-merveilleux-hiver-de-tom-le-chat": {
    "titre": "Le Merveilleux Hiver de Tom le Chat",
@@ -691,98 +585,63 @@
     "Céline Sallette"
    ],
    "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
+  },
+  "ga-132": {
+   "titre": "Les Héros du Louvre",
+   "titre_original": "Les Héros du Louvre",
+   "affiche": "https://cinegrandangle.fr/img/w780/lGi41Nho5Gz7dVo3jIEODGqdnZG.jpg",
+   "genres": "Drame, Histoire",
+   "duree_min": 105,
+   "realisateurs": [
+    "Élie Chouraqui"
+   ],
+   "acteurs": [
+    "Kad Merad",
+    "Marie Gillain",
+    "Bernard Le Coq",
+    "Jean-Hugues Anglade",
+    "Ben Attal"
+   ],
+   "synopsis": "Paris 1939. Amoureux des arts, Babi Maklouf Benhamou exerce le plus beau métier du monde : il est gardien de nuit au musée du Louvre. Mais alors que la Seconde Guerre Mondiale éclate et que l’invasion allemande est imminente, Jacques Jaujard, le conservateur du musée, organise le sauvetage secret des œuvres d’art afin qu’elles ne tombent pas aux mains des nazis. Il confie alors à Babi l’un des camions chargés de transporter les chefs-d’œuvre hors de Paris. Babi accepte, à une condition : que toute sa famille l’accompagne… C’est le début d’une aventure familiale épique et dangereuse à travers la France occupée, qui va lier à jamais le destin des trésors du Louvre à celui de la famille de Babi Maklouf…"
+  },
+  "ga-203": {
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "titre_original": "The Hunger Games: Sunrise on the Reaping",
+   "affiche": "https://cinegrandangle.fr/img/w780/2crlvf4VsSQORysk1A8o2jBUduI.jpg",
+   "genres": "Science-Fiction, Action, Aventure",
+   "duree_min": 159,
+   "realisateurs": [
+    "Francis Lawrence"
+   ],
+   "acteurs": [
+    "Joseph Zada",
+    "Jesse Plemons",
+    "Ralph Fiennes",
+    "Glenn Close",
+    "Mckenna Grace"
+   ],
+   "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène."
+  },
+  "ga-202": {
+   "titre": "Club Kid",
+   "titre_original": "Club Kid",
+   "affiche": "https://cinegrandangle.fr/img/w780/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
+   "genres": "Comédie, Drame",
+   "duree_min": 122,
+   "realisateurs": [
+    "Jordan Firstman"
+   ],
+   "acteurs": [
+    "Jordan Firstman",
+    "Reggie Absolom",
+    "Cara Delevingne",
+    "Diego Calva",
+    "Kirby Howell-Baptiste"
+   ],
+   "synopsis": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-05",
-   "time": "16:30",
-   "cinema": "P1039",
-   "movie": "1000026607",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "17:00",
-   "cinema": "BDL",
-   "movie": "bd-une-aube-nouvelle",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-05",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "17:15",
-   "cinema": "P1051",
-   "movie": "ga-189",
-   "version": "VF",
-   "screen": "Salle 1",
-   "evenement": "Avant Première"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-197",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-evt-diffusion-de-court-metrage",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-evt-spectacle-de-lecture-musicale",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000004190",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000004528",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-199",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-200",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
   {
    "date": "2026-12-06",
    "time": "16:00",
@@ -1118,6 +977,78 @@
    "movie": "ga-209",
    "version": "VOSTFR",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "14:00",
+   "cinema": "P1051",
+   "movie": "ga-132",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "312529",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-196",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-201",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000004528",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000039483",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-202",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-203",
+   "version": "VF",
+   "screen": "Salle 1"
   }
  ],
  "erreurs": []
