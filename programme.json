@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-06T14:48+01:00",
- "du": "2026-12-06",
- "au": "2026-12-12",
+ "genere_le": "2026-12-07T16:56+01:00",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
  "cinemas": [
   {
    "id": "P1039",
@@ -48,25 +48,6 @@
    ],
    "synopsis": "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
   },
-  "1000031925": {
-   "titre": "Un bon patron",
-   "titre_original": "Un bon patron",
-   "affiche": "https://all.web.img.acsta.net/img/e0/fa/e0fa1b691ed74bcdc54a9761aa33dbb4.jpg",
-   "genres": "Comédie",
-   "duree_min": 87,
-   "realisateurs": [
-    "Philippe de Chauveron"
-   ],
-   "acteurs": [
-    "Didier Bourdon",
-    "Catherine Frot",
-    "Jean-François Cayrey",
-    "François Levantal",
-    "Ludmilla von Claer",
-    "Patrick Ligardes"
-   ],
-   "synopsis": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?"
-  },
   "1000039483": {
    "titre": "Il faut brûler Maman",
    "titre_original": "Il faut brûler Maman",
@@ -104,26 +85,6 @@
     "Mariana Di Girólamo"
    ],
    "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
-  },
-  "316136": {
-   "titre": "Camembert",
-   "titre_original": "Camembert",
-   "affiche": "https://all.web.img.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-   "genres": "Comédie",
-   "duree_min": 91,
-   "realisateurs": [
-    "Matthieu Rumani",
-    "Nicolas Slomka"
-   ],
-   "acteurs": [
-    "Kristin Scott Thomas",
-    "Alex Lutz",
-    "Pascale Arbillot",
-    "Bernard Le Coq",
-    "Panayotis Pascot",
-    "Anaïde Rozam"
-   ],
-   "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
   },
   "ga-196": {
    "titre": "Demain, je tombe amoureux",
@@ -254,26 +215,6 @@
    ],
    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
   },
-  "1000024810": {
-   "titre": "La Bola Negra",
-   "titre_original": "La Bola Negra",
-   "affiche": "https://all.web.img.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
-   "genres": "Drame",
-   "duree_min": 160,
-   "realisateurs": [
-    "Javier Calvo",
-    "Javier Ambrossi"
-   ],
-   "acteurs": [
-    "Guitarricadelafuente",
-    "Miguel Bernardeau",
-    "Carlos González",
-    "Milo Quifes",
-    "Penélope Cruz",
-    "Lola Dueñas"
-   ],
-   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
-  },
   "312529": {
    "titre": "Billie, à la croisée des mondes",
    "titre_original": "Disney's Hexed",
@@ -354,19 +295,6 @@
    "acteurs": [],
    "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! SAMEDI 5 DECEMBRE SAMEDI 5 DECEMBRE",
    "bande_annonce": "https://www.youtube.com/watch?v=_rOycSq4ljE"
-  },
-  "bd-karma": {
-   "titre": "Karma",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Thriller",
-   "duree_min": 140,
-   "realisateurs": [
-    "Guillaume Canet"
-   ],
-   "acteurs": [],
-   "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement…",
-   "bande_annonce": "https://youtu.be/yMH9yfvhPg0?si=71MDRcq5fAh4jt41"
   },
   "bd-evt-duree": {
    "titre": "Durée : ?",
@@ -639,89 +567,39 @@
     "Kirby Howell-Baptiste"
    ],
    "synopsis": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
+  },
+  "ga-210": {
+   "titre": "Changer l'Eau des Fleurs",
+   "titre_original": "Changer l'Eau des Fleurs",
+   "affiche": "https://cinegrandangle.fr/img/w780/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
+   "genres": "Drame",
+   "duree_min": 138,
+   "realisateurs": [
+    "Jean-Pierre Jeunet"
+   ],
+   "acteurs": [
+    "Leïla Bekhti",
+    "Matthias Schoenaerts",
+    "Melvil Poupaud",
+    "Anouk Grinberg",
+    "Sergio Castellitto"
+   ],
+   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  },
+  "1000047295": {
+   "titre": "Ruy Blas (Comédie-Française)",
+   "titre_original": "Ruy Blas (Comédie-Française)",
+   "affiche": "https://all.web.img.acsta.net/img/10/8e/108ef300d6039a28622763b56af0d2d5.jpg",
+   "genres": "Spectacle",
+   "duree_min": 154,
+   "realisateurs": [
+    "Dominique Thiel"
+   ],
+   "acteurs": [],
+   "synopsis": "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-06",
-   "time": "16:00",
-   "cinema": "BDL",
-   "movie": "bd-le-merveilleux-hiver-de-tom-le-chat",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-06",
-   "time": "16:00",
-   "cinema": "P1039",
-   "movie": "1000024810",
-   "version": "VOSTFR",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "16:00",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "16:00",
-   "cinema": "P1042",
-   "movie": "1000031925",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-196",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-201",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "18:30",
-   "cinema": "BDL",
-   "movie": "ga-200",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-06",
-   "time": "19:30",
-   "cinema": "P1039",
-   "movie": "1000027620",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "19:30",
-   "cinema": "P1039",
-   "movie": "316136",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-karma",
-   "version": "VF",
-   "screen": null
-  },
   {
    "date": "2026-12-07",
    "time": "15:30",
@@ -1049,6 +927,70 @@
    "movie": "ga-203",
    "version": "VF",
    "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "1000041096",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "1000047295",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "cinema": "P1042",
+   "movie": "1000004528",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "313265",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-197",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-210",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000004528",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000014559",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
   }
  ],
  "erreurs": []
