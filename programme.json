@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-07T16:56+01:00",
- "du": "2026-12-07",
- "au": "2026-12-13",
+ "genere_le": "2026-12-08T16:46+01:00",
+ "du": "2026-12-08",
+ "au": "2026-12-14",
  "cinemas": [
   {
    "id": "P1039",
@@ -29,25 +29,6 @@
   }
  ],
  "films": {
-  "1000020311": {
-   "titre": "Moulin",
-   "titre_original": "Moulin",
-   "affiche": "https://all.web.img.acsta.net/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
-   "genres": "Drame, Historique",
-   "duree_min": 134,
-   "realisateurs": [
-    "László Nemes"
-   ],
-   "acteurs": [
-    "Gilles Lellouche",
-    "Lars Eidinger",
-    "Louise Bourgoin",
-    "Félix Lefebvre",
-    "Max Warburton",
-    "Hans Peterson"
-   ],
-   "synopsis": "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
-  },
   "1000039483": {
    "titre": "Il faut brûler Maman",
    "titre_original": "Il faut brûler Maman",
@@ -66,25 +47,6 @@
     "Frédéric Epaud"
    ],
    "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
-  },
-  "298024": {
-   "titre": "Wild Horse Nine",
-   "titre_original": "Wild Horse Nine",
-   "affiche": "https://all.web.img.acsta.net/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-   "genres": "Thriller",
-   "duree_min": 118,
-   "realisateurs": [
-    "Martin McDonagh"
-   ],
-   "acteurs": [
-    "Sam Rockwell",
-    "John Malkovich",
-    "Steve Buscemi",
-    "Parker Posey",
-    "Tom Waits",
-    "Mariana Di Girólamo"
-   ],
-   "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
   },
   "ga-196": {
    "titre": "Demain, je tombe amoureux",
@@ -236,24 +198,6 @@
    ],
    "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
   },
-  "ga-204": {
-   "titre": "Trafic",
-   "titre_original": "Trafic",
-   "affiche": "https://cinegrandangle.fr/img/w780/wWE4Hy7zoOVOVJpKSaNAzYTHqLy.jpg",
-   "genres": "Comédie",
-   "duree_min": 92,
-   "realisateurs": [
-    "Jacques Tati"
-   ],
-   "acteurs": [
-    "Jacques Tati",
-    "Tony Knepper",
-    "Maria Kimberly",
-    "Marcel Fraval",
-    "Honoré Bostel"
-   ],
-   "synopsis": "Dessinateur chez Altra, une petite entreprise parisienne en pleine expansion, monsieur Hulot a inventé une voiture de camping révolutionnaire, équipée d'une tente et de multiples gadgets. Ses employeurs tiennent absolument à présenter cette merveille d'ingéniosité au Salon de l'automobile qui se tiendra bientôt à Amsterdam. Après avoir chargé le prototype sur un camion, monsieur Hulot prend la direction des Pays-Bas, accompagné d'une attachée de presse. Dès la sortie de Paris, le convoi s'engage sur une autoroute surchargée. Embouteillages, crevaison, panne d'essence, accident, contrôle des douanes : la fatalité n'épargnera rien au génial inventeur..."
-  },
   "ga-205": {
    "titre": "Un bon petit soldat",
    "titre_original": "Un bon petit soldat",
@@ -272,19 +216,6 @@
    ],
    "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
   },
-  "bd-l-age-d-or": {
-   "titre": "L'Âge d'Or",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Drame",
-   "duree_min": 113,
-   "realisateurs": [
-    "Bérenger Thouin"
-   ],
-   "acteurs": [],
-   "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse.",
-   "bande_annonce": "https://youtu.be/SyRKg_jaJoc?si=i2Wjwq4um4O_8Oil"
-  },
   "bd-le-merveilleux-hiver-de-tom-le-chat": {
    "titre": "Le Merveilleux Hiver de Tom le Chat",
    "titre_original": null,
@@ -295,16 +226,6 @@
    "acteurs": [],
    "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! SAMEDI 5 DECEMBRE SAMEDI 5 DECEMBRE",
    "bande_annonce": "https://www.youtube.com/watch?v=_rOycSq4ljE"
-  },
-  "bd-evt-duree": {
-   "titre": "Durée : ?",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": null,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null
   },
   "ga-206": {
    "titre": "Sorda",
@@ -597,73 +518,137 @@
    ],
    "acteurs": [],
    "synopsis": "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu."
+  },
+  "ga-211": {
+   "titre": "L'Âge d'Or",
+   "titre_original": "L'Âge d'Or",
+   "affiche": "https://cinegrandangle.fr/img/w780/sHy6hsrdvBH5wnLVjo6JyJhTgXQ.jpg",
+   "genres": "Histoire, Drame",
+   "duree_min": 113,
+   "realisateurs": [
+    "Bérenger Thouin"
+   ],
+   "acteurs": [
+    "Souheila Yacoub",
+    "Vassili Schneider",
+    "Pierre-Antoine Billon",
+    "Yile Yara Vianello",
+    "Laïs Mayyas"
+   ],
+   "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste."
+  },
+  "ga-212": {
+   "titre": "Des jours et des nuits dans la forêt",
+   "titre_original": "অরণ্যের দিনরাত্রি",
+   "affiche": "https://cinegrandangle.fr/img/w780/tlmAW8OaHl5ZaRDXhl1YjrEdH9t.jpg",
+   "genres": "Drame, Comédie",
+   "duree_min": 115,
+   "realisateurs": [
+    "Satyajit Ray"
+   ],
+   "acteurs": [
+    "Soumitra Chatterjee",
+    "Samit Bhanja",
+    "Subhendu Chatterjee",
+    "Sharmila Tagore",
+    "Pahadi Sanyal"
+   ],
+   "synopsis": "Quatre amis de Calcutta aux personnalités très différentes font une excursion de vacances à la campagne, dans un petit village de l'État du Bihar où ils s'installent dans un bungalow. Une série d'événements mineurs, tous liés à leurs réactions respectives à leur nouvel environnement, révèle plus profondément leurs personnages."
+  },
+  "316136": {
+   "titre": "Camembert",
+   "titre_original": "Camembert",
+   "affiche": "https://all.web.img.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
+   "genres": "Comédie",
+   "duree_min": 91,
+   "realisateurs": [
+    "Matthieu Rumani",
+    "Nicolas Slomka"
+   ],
+   "acteurs": [
+    "Kristin Scott Thomas",
+    "Alex Lutz",
+    "Pascale Arbillot",
+    "Bernard Le Coq",
+    "Panayotis Pascot",
+    "Anaïde Rozam"
+   ],
+   "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
+  },
+  "bd-hunger-games-lever-de-soleil-sur-la-moisson": {
+   "titre": "Hunger Games : Lever de Soleil sur la Moisson",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Action",
+   "duree_min": 157,
+   "realisateurs": [
+    "Francis Lawrence"
+   ],
+   "acteurs": [],
+   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
+   "bande_annonce": "https://youtu.be/O6maZD4_O98?si=22vH6HO45DDbPNlr"
+  },
+  "bd-les-braves": {
+   "titre": "Les Braves",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Drame",
+   "duree_min": 128,
+   "realisateurs": [
+    "Lukas Dhont"
+   ],
+   "acteurs": [],
+   "synopsis": "1916. Première guerre mondiale. Front belge. Pierre vient de rejoindre les troupes, impatient de faire ses preuves. Derrière les lignes, dans l'équipe de ravitaillement en vivres et en matériel, Francis organise des spectacles pour maintenir le moral des soldats.",
+   "bande_annonce": "https://youtu.be/f8PDzB_Ssok?si=Adn851kjisknuNFp"
+  },
+  "bd-carmen": {
+   "titre": "Carmen",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": 86,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null,
+   "bande_annonce": "https://www.youtube.com/watch?v=ESeCaB0FtT0"
+  },
+  "bd-gabin": {
+   "titre": "Gabin",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Documentaire",
+   "duree_min": 96,
+   "realisateurs": [
+    "Maxence Voiseux"
+   ],
+   "acteurs": [],
+   "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves.",
+   "bande_annonce": "https://youtu.be/IqYpg686N68?si=nZs3W0z6cdVwMW5N"
+  },
+  "bd-lab-pan": {
+   "titre": "Lab pan",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": 118,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null,
+   "bande_annonce": null
+  },
+  "bd-affreunard": {
+   "titre": "Affreunard",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": 44,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null,
+   "bande_annonce": "https://www.youtube.com/watch?v=1eRSBb9njcM"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-07",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "298024",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-l-age-d-or",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-07",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000020311",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "20:00",
-   "cinema": "P1042",
-   "movie": "1000027620",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-evt-duree",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-07",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-204",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-205",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
   {
    "date": "2026-12-08",
    "time": "14:30",
@@ -722,6 +707,14 @@
   },
   {
    "date": "2026-12-09",
+   "time": "15:30",
+   "cinema": "BDL",
+   "movie": "1000022995",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-09",
    "time": "16:00",
    "cinema": "P1039",
    "movie": "312529",
@@ -743,6 +736,22 @@
    "movie": "1000047512",
    "version": "VF",
    "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-hunger-games-lever-de-soleil-sur-la-moisson",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-les-braves",
+   "version": "VOSTFR",
+   "screen": null
   },
   {
    "date": "2026-12-09",
@@ -786,6 +795,14 @@
   },
   {
    "date": "2026-12-10",
+   "time": "16:00",
+   "cinema": "BDL",
+   "movie": "bd-1518",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-10",
    "time": "17:30",
    "cinema": "P1051",
    "movie": "ga-201",
@@ -799,6 +816,14 @@
    "movie": "ga-205",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:30",
+   "cinema": "BDL",
+   "movie": "bd-carmen",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-10",
@@ -826,6 +851,22 @@
   },
   {
    "date": "2026-12-11",
+   "time": "15:30",
+   "cinema": "BDL",
+   "movie": "316136",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-11",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-gabin",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-11",
    "time": "19:00",
    "cinema": "P1039",
    "movie": "1000022995",
@@ -839,6 +880,14 @@
    "movie": "313265",
    "version": "VF",
    "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "1000022995",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-11",
@@ -898,6 +947,22 @@
   },
   {
    "date": "2026-12-12",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-lab-pan",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-hunger-games-lever-de-soleil-sur-la-moisson",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-12",
    "time": "20:30",
    "cinema": "P1039",
    "movie": "1000004528",
@@ -935,6 +1000,14 @@
    "movie": "1000041096",
    "version": "VF",
    "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "cinema": "BDL",
+   "movie": "bd-affreunard",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-13",
@@ -978,6 +1051,14 @@
   },
   {
    "date": "2026-12-13",
+   "time": "18:30",
+   "cinema": "BDL",
+   "movie": "316136",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-13",
    "time": "20:30",
    "cinema": "P1039",
    "movie": "1000004528",
@@ -991,6 +1072,62 @@
    "movie": "1000014559",
    "version": "VOSTFR",
    "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "1000022995",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:00",
+   "cinema": "P1042",
+   "movie": "1000014559",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-gabin",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-211",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-212",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "1000027620",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "316136",
+   "version": "VF",
+   "screen": "SALLE 1"
   }
  ],
  "erreurs": []
