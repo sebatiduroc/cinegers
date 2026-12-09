@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-08T16:46+01:00",
- "du": "2026-12-08",
- "au": "2026-12-14",
+ "genere_le": "2026-12-09T19:11+01:00",
+ "du": "2026-12-09",
+ "au": "2026-12-15",
  "cinemas": [
   {
    "id": "P1039",
@@ -83,24 +83,6 @@
     "Tracey Ullman"
    ],
    "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…"
-  },
-  "ga-200": {
-   "titre": "Scrooge",
-   "titre_original": "Ebenezer",
-   "affiche": "https://cinegrandangle.fr/img/w780/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg",
-   "genres": "Fantastique, Comédie",
-   "duree_min": 115,
-   "realisateurs": [
-    "Ti West"
-   ],
-   "acteurs": [
-    "Johnny Depp",
-    "Rupert Grint",
-    "Daisy Ridley",
-    "Tramell Tillman",
-    "Ian McKellen"
-   ],
-   "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur."
   },
   "1000027620": {
    "titre": "Un bon petit soldat",
@@ -215,17 +197,6 @@
     "Adrien Bobinet"
    ],
    "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
-  },
-  "bd-le-merveilleux-hiver-de-tom-le-chat": {
-   "titre": "Le Merveilleux Hiver de Tom le Chat",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Animation",
-   "duree_min": 62,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! SAMEDI 5 DECEMBRE SAMEDI 5 DECEMBRE",
-   "bande_annonce": "https://www.youtube.com/watch?v=_rOycSq4ljE"
   },
   "ga-206": {
    "titre": "Sorda",
@@ -646,65 +617,65 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=1eRSBb9njcM"
+  },
+  "ga-213": {
+   "titre": "Gabin",
+   "titre_original": "Gabin",
+   "affiche": "https://cinegrandangle.fr/img/w780/cVEnzhnfFvfwAeqF7hHAj6hPG7t.jpg",
+   "genres": "Documentaire",
+   "duree_min": 105,
+   "realisateurs": [
+    "Maxence Voiseux"
+   ],
+   "acteurs": [
+    "Gabin Jourdel",
+    "Patricia Jourdel",
+    "Dominique Jourdel",
+    "Lilou Duflos-Lamotte",
+    "Catherine Ranson"
+   ],
+   "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
+  },
+  "1000004190": {
+   "titre": "Demain je tombe amoureux",
+   "titre_original": "Demain je tombe amoureux",
+   "affiche": "https://all.web.img.acsta.net/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
+   "genres": "Comédie",
+   "duree_min": 107,
+   "realisateurs": [
+    "Martin Provost"
+   ],
+   "acteurs": [
+    "Fabrice Luchini",
+    "Emmanuelle Devos",
+    "Chiara Mastroianni",
+    "Carole Bouquet",
+    "Hélène Alexandridis",
+    "Evelyne Istria"
+   ],
+   "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
+  },
+  "1000043822": {
+   "titre": "Congo Boy",
+   "titre_original": "Congo Boy",
+   "affiche": "https://all.web.img.acsta.net/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg",
+   "genres": "Drame",
+   "duree_min": 90,
+   "realisateurs": [
+    "Rafiki Fariala"
+   ],
+   "acteurs": [
+    "Bradley Fiomona",
+    "Dieufera Sana",
+    "Hubert Ngbolo",
+    "Christy Djomanda Louba",
+    "Gloria Ambacko",
+    "Pétruche Mbomba"
+   ],
+   "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-08",
-   "time": "14:30",
-   "cinema": "BDL",
-   "movie": "ga-200",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-le-merveilleux-hiver-de-tom-le-chat",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-1518",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000004528",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000039483",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-196",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-197",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
   {
    "date": "2026-12-09",
    "time": "15:30",
@@ -1128,6 +1099,62 @@
    "movie": "316136",
    "version": "VF",
    "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:30",
+   "cinema": "BDL",
+   "movie": "bd-gabin",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-affreunard",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-15",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "1000004190",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "1000043822",
+   "version": "VOSTFR",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "1000047295",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-210",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-213",
+   "version": "VF",
+   "screen": "Salle 2"
   }
  ],
  "erreurs": []
