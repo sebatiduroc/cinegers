@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-09T19:11+01:00",
- "du": "2026-12-09",
- "au": "2026-12-15",
+ "genere_le": "2026-12-10T20:58+01:00",
+ "du": "2026-12-10",
+ "au": "2026-12-16",
  "cinemas": [
   {
    "id": "P1039",
@@ -198,42 +198,6 @@
    ],
    "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
   },
-  "ga-206": {
-   "titre": "Sorda",
-   "titre_original": "Sorda",
-   "affiche": "https://cinegrandangle.fr/img/w780/sWK3iTK4LrJe2pVs1oQXW28ruAY.jpg",
-   "genres": "Drame",
-   "duree_min": 99,
-   "realisateurs": [
-    "Eva Libertad"
-   ],
-   "acteurs": [
-    "Miriam Garlo",
-    "Álvaro Cervantes",
-    "Elena Irureta",
-    "Joaquín Notario",
-    "Daniela Saura Pérez"
-   ],
-   "synopsis": "Angela et Hector forment un couple heureux, malgré la surdité d’Angela. Son compagnon ayant appris la langue des signes et elle à lire sur les lèvres, ils vivent cette différence le plus simplement possible. Mais sa grossesse pourrait bien tout changer..."
-  },
-  "ga-207": {
-   "titre": "Ce qui nous mène à toi",
-   "titre_original": "Ce qui nous mène à toi",
-   "affiche": "https://cinegrandangle.fr/img/w780/haUbAmN1P3VnnXtE2KtWWZ06gjp.jpg",
-   "genres": "Drame",
-   "duree_min": 96,
-   "realisateurs": [
-    "Khalil Cherti"
-   ],
-   "acteurs": [
-    "Nina Meurisse",
-    "Sofian Khammes",
-    "Maria de Medeiros",
-    "Aurélia Petit",
-    "Claire Dumas"
-   ],
-   "synopsis": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est infertile. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…"
-  },
   "1000041096": {
    "titre": "Le Noël d'Ernest et Célestine",
    "titre_original": "Le Noël d'Ernest et Célestine",
@@ -245,43 +209,6 @@
    ],
    "acteurs": [],
    "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
-  },
-  "1000047512": {
-   "titre": "Petite Casbah",
-   "titre_original": "Petite Casbah",
-   "affiche": "https://all.web.img.acsta.net/img/17/54/17541c911a486e7b1a8a08911805be6e.jpg",
-   "genres": "Animation, Famille",
-   "duree_min": 84,
-   "realisateurs": [
-    "Antoine Colomb"
-   ],
-   "acteurs": [
-    "Alicia Hava",
-    "Céline Ronte",
-    "Magali Rosenzweig",
-    "Alice Orsat",
-    "Mathilde Carmes"
-   ],
-   "synopsis": "Algérie, juin 1955. Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger. Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête."
-  },
-  "2614": {
-   "titre": "Mon oncle",
-   "titre_original": "Mon oncle",
-   "affiche": "https://all.web.img.acsta.net/img/3a/36/3a36ea2b9550756306bcb9bd9db5629d.jpg",
-   "genres": "Comédie",
-   "duree_min": 116,
-   "realisateurs": [
-    "Jacques Tati"
-   ],
-   "acteurs": [
-    "Jacques Tati",
-    "Jean-Pierre Zola",
-    "Adrienne Servantie",
-    "Alain Becourt",
-    "Lucien Fregis",
-    "Dominique Marie"
-   ],
-   "synopsis": "Le petit Gérard aime passer du temps avec son oncle, M. Hulot, un personnage rêveur et bohème qui habite un quartier populaire et joyeux de la banlieue parisienne. Ses parents, M. et Mme Arpel, résident quant à eux dans une villa moderne et luxueuse, où ils mènent une existence monotone et aseptisée. Un jour que Gérard rentre d’une énième virée avec son oncle, M. Arpel prend la décision d’éloigner son fils de M. Hulot. Il tente alors de lui trouver un travail dans son usine de plastique, tandis que sa femme lui organise un rendez-vous galant avec l’une de leurs voisines…"
   },
   "bd-1518": {
    "titre": "1518",
@@ -559,19 +486,6 @@
    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
    "bande_annonce": "https://youtu.be/O6maZD4_O98?si=22vH6HO45DDbPNlr"
   },
-  "bd-les-braves": {
-   "titre": "Les Braves",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Drame",
-   "duree_min": 128,
-   "realisateurs": [
-    "Lukas Dhont"
-   ],
-   "acteurs": [],
-   "synopsis": "1916. Première guerre mondiale. Front belge. Pierre vient de rejoindre les troupes, impatient de faire ses preuves. Derrière les lignes, dans l'équipe de ravitaillement en vivres et en matériel, Francis organise des spectacles pour maintenir le moral des soldats.",
-   "bande_annonce": "https://youtu.be/f8PDzB_Ssok?si=Adn851kjisknuNFp"
-  },
   "bd-carmen": {
    "titre": "Carmen",
    "titre_original": null,
@@ -673,89 +587,22 @@
     "Pétruche Mbomba"
    ],
    "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
+  },
+  "1000046705": {
+   "titre": "À la poursuite de l’Affreunard",
+   "titre_original": "À la poursuite de l’Affreunard",
+   "affiche": "https://all.web.img.acsta.net/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg",
+   "genres": "Animation, Famille",
+   "duree_min": 44,
+   "realisateurs": [
+    "Benjamin Botella",
+    "Zoltan Horvath"
+   ],
+   "acteurs": [],
+   "synopsis": "Un programme de 3 courts-métrages d’animation. - Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête… - La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis. - À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-09",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "1000022995",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-09",
-   "time": "16:00",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "16:30",
-   "cinema": "P1039",
-   "movie": "1000041096",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "16:30",
-   "cinema": "P1042",
-   "movie": "1000047512",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-hunger-games-lever-de-soleil-sur-la-moisson",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-les-braves",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000027620",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "2614",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-206",
-   "version": "VOSTFR",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-207",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
   {
    "date": "2026-12-10",
    "time": "15:00",
@@ -1155,6 +1002,22 @@
    "movie": "ga-213",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:00",
+   "cinema": "P1042",
+   "movie": "1000041096",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:30",
+   "cinema": "P1042",
+   "movie": "1000046705",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
   }
  ],
  "erreurs": []
