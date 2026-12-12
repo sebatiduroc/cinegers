@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-11T22:11+01:00",
- "du": "2026-12-11",
- "au": "2026-12-17",
+ "genere_le": "2026-12-12T20:55+01:00",
+ "du": "2026-12-12",
+ "au": "2026-12-18",
  "cinemas": [
   {
    "id": "P1039",
@@ -229,42 +229,6 @@
     "Alban Lenoir"
    ],
    "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
-  },
-  "ga-208": {
-   "titre": "Paper Tiger",
-   "titre_original": "Paper Tiger",
-   "affiche": "https://cinegrandangle.fr/img/w780/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
-   "genres": "Crime, Drame, Thriller",
-   "duree_min": 115,
-   "realisateurs": [
-    "James Gray"
-   ],
-   "acteurs": [
-    "Adam Driver",
-    "Miles Teller",
-    "Scarlett Johansson",
-    "Gavin Goudey",
-    "Roman Engel"
-   ],
-   "synopsis": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-  },
-  "ga-209": {
-   "titre": "Congo Boy",
-   "titre_original": "Congo Boy",
-   "affiche": "https://cinegrandangle.fr/img/w780/sx7nDO5b4bj46u2BXbe34b5cph4.jpg",
-   "genres": "Drame, Musique",
-   "duree_min": 90,
-   "realisateurs": [
-    "Rafiki Fariala"
-   ],
-   "acteurs": [
-    "Bradley Fiomona Dembeasset",
-    "Christy Djomanda Louba",
-    "Pétruche Mbomba",
-    "Rosiana Kotozia",
-    "Gloria Ambacko"
-   ],
-   "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
   },
   "1000022995": {
    "titre": "Jupiter",
@@ -560,65 +524,63 @@
     "Albane Beaugé"
    ],
    "synopsis": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
+  },
+  "ga-200": {
+   "titre": "Scrooge",
+   "titre_original": "Ebenezer",
+   "affiche": "https://cinegrandangle.fr/img/w780/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg",
+   "genres": "Fantastique, Comédie",
+   "duree_min": 115,
+   "realisateurs": [
+    "Ti West"
+   ],
+   "acteurs": [
+    "Johnny Depp",
+    "Rupert Grint",
+    "Daisy Ridley",
+    "Tramell Tillman",
+    "Ian McKellen"
+   ],
+   "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur."
+  },
+  "ga-214": {
+   "titre": "Dune : Troisième partie",
+   "titre_original": "Dune: Part Three",
+   "affiche": "https://cinegrandangle.fr/img/w780/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+   "genres": "Science-Fiction, Aventure",
+   "duree_min": 150,
+   "realisateurs": [
+    "Denis Villeneuve"
+   ],
+   "acteurs": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson"
+   ],
+   "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir."
+  },
+  "ga-215": {
+   "titre": "Claude",
+   "titre_original": "Claude",
+   "affiche": "https://cinegrandangle.fr/img/w780/pLm5YMcyL6vNeRDNac9LcYp1yxh.jpg",
+   "genres": "Comédie, Familial",
+   "duree_min": 90,
+   "realisateurs": [
+    "Clément Michel"
+   ],
+   "acteurs": [
+    "André Dussollier",
+    "Valérie Donzelli",
+    "Kyan Khojandi",
+    "Marie-Julie Baup",
+    "Albane Beaugé"
+   ],
+   "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-11",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "316136",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-gabin",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-11",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000022995",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "1000022995",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-208",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-209",
-   "version": "VOSTFR",
-   "screen": "Salle 2"
-  },
   {
    "date": "2026-12-12",
    "time": "14:00",
@@ -909,6 +871,14 @@
   },
   {
    "date": "2026-12-16",
+   "time": "10:30",
+   "cinema": "P1051",
+   "movie": "ga-201",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-16",
    "time": "16:30",
    "cinema": "P1042",
    "movie": "1000046705",
@@ -917,11 +887,35 @@
   },
   {
    "date": "2026-12-17",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-200",
+   "version": "VOSTFR",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-17",
    "time": "20:00",
    "cinema": "P1042",
    "movie": "1000038378",
    "version": "VF",
    "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-214",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-215",
+   "version": "VF",
+   "screen": "Salle 2"
   }
  ],
  "erreurs": []
