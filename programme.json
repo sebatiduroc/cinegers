@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-12T20:55+01:00",
- "du": "2026-12-12",
- "au": "2026-12-18",
+ "genere_le": "2026-12-13T20:21+01:00",
+ "du": "2026-12-13",
+ "au": "2026-12-19",
  "cinemas": [
   {
    "id": "P1039",
@@ -29,43 +29,6 @@
   }
  ],
  "films": {
-  "1000039483": {
-   "titre": "Il faut brûler Maman",
-   "titre_original": "Il faut brûler Maman",
-   "affiche": "https://all.web.img.acsta.net/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-   "genres": "Comédie",
-   "duree_min": 81,
-   "realisateurs": [
-    "Albert Dupontel"
-   ],
-   "acteurs": [
-    "Louise Coldefy",
-    "Julia Piaton",
-    "Artus",
-    "Albert Dupontel",
-    "Johann Dionnet",
-    "Frédéric Epaud"
-   ],
-   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
-  },
-  "ga-196": {
-   "titre": "Demain, je tombe amoureux",
-   "titre_original": "Demain, je tombe amoureux",
-   "affiche": "https://cinegrandangle.fr/img/w780/pAXDKVr5qErSlyv9WB3lJ8cdPip.jpg",
-   "genres": "Comédie",
-   "duree_min": 107,
-   "realisateurs": [
-    "Martin Provost"
-   ],
-   "acteurs": [
-    "Fabrice Luchini",
-    "Emmanuelle Devos",
-    "Chiara Mastroianni",
-    "Carole Bouquet",
-    "Hélène Alexandridis"
-   ],
-   "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une élève l'interroge sur ses propres sentiments. Émile est-il toujours amoureux de sa femme ? Incapable de répondre, il découvre, une fois rentré chez lui, que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Deux rencontres et une retrouvaille vont alors l'aider à se réinventer."
-  },
   "ga-197": {
    "titre": "Billie, à la croisée des mondes",
    "titre_original": "Hexed",
@@ -159,27 +122,6 @@
    ],
    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
   },
-  "312529": {
-   "titre": "Billie, à la croisée des mondes",
-   "titre_original": "Disney's Hexed",
-   "affiche": "https://all.web.img.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-   "genres": "Animation, Famille, Fantastique, Aventure, Comédie",
-   "duree_min": 106,
-   "realisateurs": [
-    "Fawn Veerasunthorn",
-    "Jason Hand",
-    "Josie Trinidad"
-   ],
-   "acteurs": [
-    "Chloé Jouannet",
-    "Valérie Siclay",
-    "Jodie Foster",
-    "Jeremy Ferrari",
-    "Nathalie Kanoui",
-    "Franck Vincent"
-   ],
-   "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-  },
   "1000041096": {
    "titre": "Le Noël d'Ernest et Célestine",
    "titre_original": "Le Noël d'Ernest et Célestine",
@@ -211,25 +153,6 @@
    ],
    "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
   },
-  "1000018371": {
-   "titre": "Changer l'eau des fleurs",
-   "titre_original": "Changer l'eau des fleurs",
-   "affiche": "https://all.web.img.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
-   "genres": "Drame",
-   "duree_min": 138,
-   "realisateurs": [
-    "Jean-Pierre Jeunet"
-   ],
-   "acteurs": [
-    "Leïla Bekhti",
-    "Matthias Schoenaerts",
-    "Melvil Poupaud",
-    "Anouk Grinberg",
-    "Sergio Castellitto",
-    "Alban Lenoir"
-   ],
-   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
-  },
   "1000022995": {
    "titre": "Jupiter",
    "titre_original": "Jupiter",
@@ -248,60 +171,6 @@
     "Céline Sallette"
    ],
    "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
-  },
-  "ga-132": {
-   "titre": "Les Héros du Louvre",
-   "titre_original": "Les Héros du Louvre",
-   "affiche": "https://cinegrandangle.fr/img/w780/lGi41Nho5Gz7dVo3jIEODGqdnZG.jpg",
-   "genres": "Drame, Histoire",
-   "duree_min": 105,
-   "realisateurs": [
-    "Élie Chouraqui"
-   ],
-   "acteurs": [
-    "Kad Merad",
-    "Marie Gillain",
-    "Bernard Le Coq",
-    "Jean-Hugues Anglade",
-    "Ben Attal"
-   ],
-   "synopsis": "Paris 1939. Amoureux des arts, Babi Maklouf Benhamou exerce le plus beau métier du monde : il est gardien de nuit au musée du Louvre. Mais alors que la Seconde Guerre Mondiale éclate et que l’invasion allemande est imminente, Jacques Jaujard, le conservateur du musée, organise le sauvetage secret des œuvres d’art afin qu’elles ne tombent pas aux mains des nazis. Il confie alors à Babi l’un des camions chargés de transporter les chefs-d’œuvre hors de Paris. Babi accepte, à une condition : que toute sa famille l’accompagne… C’est le début d’une aventure familiale épique et dangereuse à travers la France occupée, qui va lier à jamais le destin des trésors du Louvre à celui de la famille de Babi Maklouf…"
-  },
-  "ga-203": {
-   "titre": "Hunger Games : Lever de soleil sur la moisson",
-   "titre_original": "The Hunger Games: Sunrise on the Reaping",
-   "affiche": "https://cinegrandangle.fr/img/w780/2crlvf4VsSQORysk1A8o2jBUduI.jpg",
-   "genres": "Science-Fiction, Action, Aventure",
-   "duree_min": 159,
-   "realisateurs": [
-    "Francis Lawrence"
-   ],
-   "acteurs": [
-    "Joseph Zada",
-    "Jesse Plemons",
-    "Ralph Fiennes",
-    "Glenn Close",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène."
-  },
-  "ga-202": {
-   "titre": "Club Kid",
-   "titre_original": "Club Kid",
-   "affiche": "https://cinegrandangle.fr/img/w780/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-   "genres": "Comédie, Drame",
-   "duree_min": 122,
-   "realisateurs": [
-    "Jordan Firstman"
-   ],
-   "acteurs": [
-    "Jordan Firstman",
-    "Reggie Absolom",
-    "Cara Delevingne",
-    "Diego Calva",
-    "Kirby Howell-Baptiste"
-   ],
-   "synopsis": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
   },
   "ga-210": {
    "titre": "Changer l'Eau des Fleurs",
@@ -389,19 +258,6 @@
    ],
    "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
   },
-  "bd-hunger-games-lever-de-soleil-sur-la-moisson": {
-   "titre": "Hunger Games : Lever de Soleil sur la Moisson",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Action",
-   "duree_min": 157,
-   "realisateurs": [
-    "Francis Lawrence"
-   ],
-   "acteurs": [],
-   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
-   "bande_annonce": "https://youtu.be/O6maZD4_O98?si=22vH6HO45DDbPNlr"
-  },
   "bd-gabin": {
    "titre": "Gabin",
    "titre_original": null,
@@ -414,17 +270,6 @@
    "acteurs": [],
    "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves.",
    "bande_annonce": "https://youtu.be/IqYpg686N68?si=nZs3W0z6cdVwMW5N"
-  },
-  "bd-lab-pan": {
-   "titre": "Lab pan",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 118,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": null
   },
   "bd-affreunard": {
    "titre": "Affreunard",
@@ -578,97 +423,79 @@
     "Albane Beaugé"
    ],
    "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
+  },
+  "ga-209": {
+   "titre": "Congo Boy",
+   "titre_original": "Congo Boy",
+   "affiche": "https://cinegrandangle.fr/img/w780/sx7nDO5b4bj46u2BXbe34b5cph4.jpg",
+   "genres": "Drame, Musique",
+   "duree_min": 90,
+   "realisateurs": [
+    "Rafiki Fariala"
+   ],
+   "acteurs": [
+    "Bradley Fiomona Dembeasset",
+    "Christy Djomanda Louba",
+    "Pétruche Mbomba",
+    "Rosiana Kotozia",
+    "Gloria Ambacko"
+   ],
+   "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
+  },
+  "ga-216": {
+   "titre": "Jupiter",
+   "titre_original": "Jupiter",
+   "affiche": "https://cinegrandangle.fr/img/w780/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
+   "genres": "Drame, Thriller",
+   "duree_min": 87,
+   "realisateurs": [
+    "Alexandre Smia"
+   ],
+   "acteurs": [
+    "Denis Ménochet",
+    "Ella Rumpf",
+    "Céline Sallette",
+    "Dominique Blanc",
+    "Reda Kateb"
+   ],
+   "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
+  },
+  "ga-217": {
+   "titre": "Mon beau-père, ma belle-fille et moi",
+   "titre_original": "Focker In-Law",
+   "affiche": "https://cinegrandangle.fr/img/w780/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
+   "genres": "Comédie, Romance",
+   "duree_min": 105,
+   "realisateurs": [
+    "John Hamburg"
+   ],
+   "acteurs": [
+    "Ben Stiller",
+    "Robert De Niro",
+    "Ariana Grande",
+    "Skyler Gisondo",
+    "Teri Polo"
+   ],
+   "synopsis": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui."
+  },
+  "1000046257": {
+   "titre": "Le lac des cygnes (Opéra de Paris)",
+   "titre_original": "Le lac des cygnes (Opéra de Paris)",
+   "affiche": "https://all.web.img.acsta.net/img/a2/32/a2323739cd38d060e85a85646eef1359.jpg",
+   "genres": "Ballet",
+   "duree_min": 140,
+   "realisateurs": [
+    "Isabelle Julien"
+   ],
+   "acteurs": [
+    "Sae Eun Park",
+    "Paul Marque",
+    "Pablo Legasa"
+   ],
+   "synopsis": "Le prince Siegfried est sommé par ses parents de choisir une épouse, mais au bord d'un lac il rencontre une mystérieuse femme-cygne, Odette, ensorcelée par le sorcier Rothbart. Seul un serment sincère peut la sauver. Captivé, il lui jure un amour éternel, jusqu'à sa rencontre avec Odile, le cygne noir... Ballet féerique rythmé par la musique étincelante de Tchaïkovski, Le Lac des cygnes est créé en 1877 pour le Théâtre Bolchoï de Moscou et remonté plus tard par Marius Petipa et Lev Ivanov. Près de cent ans après, Rudolf Noureev donne en 1984 sa propre lecture du ballet à l’Opéra national de Paris. Ballet en deux actes."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-12",
-   "time": "14:00",
-   "cinema": "P1051",
-   "movie": "ga-132",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "1000018371",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-196",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-201",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-lab-pan",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-hunger-games-lever-de-soleil-sur-la-moisson",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000004528",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000039483",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-202",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-203",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
   {
    "date": "2026-12-13",
    "time": "15:00",
@@ -914,6 +741,46 @@
    "time": "20:30",
    "cinema": "P1051",
    "movie": "ga-215",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "1000046257",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-209",
+   "version": "VOSTFR",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-210",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-216",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-217",
    "version": "VF",
    "screen": "Salle 2"
   }
