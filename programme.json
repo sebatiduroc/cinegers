@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-13T20:21+01:00",
- "du": "2026-12-13",
- "au": "2026-12-19",
+ "genere_le": "2026-12-14T22:21+01:00",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
  "cinemas": [
   {
    "id": "P1039",
@@ -66,25 +66,6 @@
    ],
    "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
   },
-  "313265": {
-   "titre": "Astérix - Le Royaume de Nubie",
-   "titre_original": "Astérix - Le Royaume de Nubie",
-   "affiche": "https://all.web.img.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-   "genres": "Animation, Famille, Aventure, Comédie, Historique",
-   "duree_min": 86,
-   "realisateurs": [
-    "Alexandre Heboyan"
-   ],
-   "acteurs": [
-    "Christian Clavier",
-    "François-Xavier Demaison",
-    "Eye Haïdara",
-    "Issa Doumbia",
-    "Claudia Tagbo",
-    "Lucien Jean-Baptiste"
-   ],
-   "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
-  },
   "ga-201": {
    "titre": "Astérix : Le Royaume de Nubie",
    "titre_original": "Astérix - Le Royaume de Nubie",
@@ -102,25 +83,6 @@
     "Eye Haïdara"
    ],
    "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village."
-  },
-  "1000004528": {
-   "titre": "Hunger Games : Lever de soleil sur la moisson",
-   "titre_original": "The Hunger Games: Sunrise On The Reaping",
-   "affiche": "https://all.web.img.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-   "genres": "Action, Aventure, Drame, Science fiction",
-   "duree_min": 158,
-   "realisateurs": [
-    "Francis Lawrence"
-   ],
-   "acteurs": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace",
-    "Jesse Plemons",
-    "Ralph Fiennes",
-    "Glenn Close"
-   ],
-   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
   },
   "1000041096": {
    "titre": "Le Noël d'Ernest et Célestine",
@@ -493,89 +455,52 @@
     "Pablo Legasa"
    ],
    "synopsis": "Le prince Siegfried est sommé par ses parents de choisir une épouse, mais au bord d'un lac il rencontre une mystérieuse femme-cygne, Odette, ensorcelée par le sorcier Rothbart. Seul un serment sincère peut la sauver. Captivé, il lui jure un amour éternel, jusqu'à sa rencontre avec Odile, le cygne noir... Ballet féerique rythmé par la musique étincelante de Tchaïkovski, Le Lac des cygnes est créé en 1877 pour le Théâtre Bolchoï de Moscou et remonté plus tard par Marius Petipa et Lev Ivanov. Près de cent ans après, Rudolf Noureev donne en 1984 sa propre lecture du ballet à l’Opéra national de Paris. Ballet en deux actes."
+  },
+  "324508": {
+   "titre": "Dune : Troisième partie",
+   "titre_original": "Dune: Part Three",
+   "affiche": "https://all.web.img.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
+   "genres": "Science fiction, Aventure, Action",
+   "duree_min": 151,
+   "realisateurs": [
+    "Denis Villeneuve"
+   ],
+   "acteurs": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Anya Taylor-Joy",
+    "Florence Pugh",
+    "Robert Pattinson"
+   ],
+   "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
+  },
+  "bd-billie": {
+   "titre": "Billie",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "",
+   "duree_min": 110,
+   "realisateurs": [],
+   "acteurs": [],
+   "synopsis": null,
+   "bande_annonce": "https://youtu.be/l5q_zQzKva0?si=18sCKf-UIa_iFqOy"
+  },
+  "bd-barca-zou": {
+   "titre": "Barça Zou",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Comédie",
+   "duree_min": 86,
+   "realisateurs": [
+    "Paul Nouhet"
+   ],
+   "acteurs": [],
+   "synopsis": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film.",
+   "bande_annonce": "https://youtu.be/MMik3nbb49k?si=dhHao28IsjbAftS6"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-13",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "1000041096",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "16:00",
-   "cinema": "BDL",
-   "movie": "bd-affreunard",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-13",
-   "time": "16:00",
-   "cinema": "P1039",
-   "movie": "1000047295",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "16:00",
-   "cinema": "P1042",
-   "movie": "1000004528",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-197",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-210",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "18:30",
-   "cinema": "BDL",
-   "movie": "316136",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-13",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000004528",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000014559",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
   {
    "date": "2026-12-14",
    "time": "18:00",
@@ -706,11 +631,43 @@
   },
   {
    "date": "2026-12-16",
+   "time": "11:00",
+   "cinema": "BDL",
+   "movie": "bd-billie",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:00",
+   "cinema": "BDL",
+   "movie": "bd-barca-zou",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-16",
    "time": "16:30",
    "cinema": "P1042",
    "movie": "1000046705",
    "version": "VF",
    "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "1000014559",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2026-12-16",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "1000027620",
+   "version": "VF",
+   "screen": null
   },
   {
    "date": "2026-12-17",
@@ -745,6 +702,22 @@
    "screen": "Salle 2"
   },
   {
+   "date": "2026-12-18",
+   "time": "21:00",
+   "cinema": "BDL",
+   "movie": "bd-billie",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:30",
+   "cinema": "BDL",
+   "movie": "1000014559",
+   "version": "VF",
+   "screen": null
+  },
+  {
    "date": "2026-12-19",
    "time": "16:00",
    "cinema": "P1039",
@@ -770,6 +743,22 @@
   },
   {
    "date": "2026-12-19",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "1000043822",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "ga-217",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-19",
    "time": "20:30",
    "cinema": "P1051",
    "movie": "ga-216",
@@ -783,6 +772,46 @@
    "movie": "ga-217",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "cinema": "BDL",
+   "movie": "bd-billie",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "cinema": "P1042",
+   "movie": "324508",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-197",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-214",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:30",
+   "cinema": "BDL",
+   "movie": "1000004190",
+   "version": "VF",
+   "screen": null
   }
  ],
  "erreurs": []
