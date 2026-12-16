@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-14T22:21+01:00",
- "du": "2026-12-14",
- "au": "2026-12-20",
+ "genere_le": "2026-12-16T01:37+01:00",
+ "du": "2026-12-16",
+ "au": "2026-12-22",
  "cinemas": [
   {
    "id": "P1039",
@@ -151,116 +151,6 @@
     "Sergio Castellitto"
    ],
    "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
-  },
-  "1000047295": {
-   "titre": "Ruy Blas (Comédie-Française)",
-   "titre_original": "Ruy Blas (Comédie-Française)",
-   "affiche": "https://all.web.img.acsta.net/img/10/8e/108ef300d6039a28622763b56af0d2d5.jpg",
-   "genres": "Spectacle",
-   "duree_min": 154,
-   "realisateurs": [
-    "Dominique Thiel"
-   ],
-   "acteurs": [],
-   "synopsis": "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu."
-  },
-  "ga-211": {
-   "titre": "L'Âge d'Or",
-   "titre_original": "L'Âge d'Or",
-   "affiche": "https://cinegrandangle.fr/img/w780/sHy6hsrdvBH5wnLVjo6JyJhTgXQ.jpg",
-   "genres": "Histoire, Drame",
-   "duree_min": 113,
-   "realisateurs": [
-    "Bérenger Thouin"
-   ],
-   "acteurs": [
-    "Souheila Yacoub",
-    "Vassili Schneider",
-    "Pierre-Antoine Billon",
-    "Yile Yara Vianello",
-    "Laïs Mayyas"
-   ],
-   "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste."
-  },
-  "ga-212": {
-   "titre": "Des jours et des nuits dans la forêt",
-   "titre_original": "অরণ্যের দিনরাত্রি",
-   "affiche": "https://cinegrandangle.fr/img/w780/tlmAW8OaHl5ZaRDXhl1YjrEdH9t.jpg",
-   "genres": "Drame, Comédie",
-   "duree_min": 115,
-   "realisateurs": [
-    "Satyajit Ray"
-   ],
-   "acteurs": [
-    "Soumitra Chatterjee",
-    "Samit Bhanja",
-    "Subhendu Chatterjee",
-    "Sharmila Tagore",
-    "Pahadi Sanyal"
-   ],
-   "synopsis": "Quatre amis de Calcutta aux personnalités très différentes font une excursion de vacances à la campagne, dans un petit village de l'État du Bihar où ils s'installent dans un bungalow. Une série d'événements mineurs, tous liés à leurs réactions respectives à leur nouvel environnement, révèle plus profondément leurs personnages."
-  },
-  "316136": {
-   "titre": "Camembert",
-   "titre_original": "Camembert",
-   "affiche": "https://all.web.img.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-   "genres": "Comédie",
-   "duree_min": 91,
-   "realisateurs": [
-    "Matthieu Rumani",
-    "Nicolas Slomka"
-   ],
-   "acteurs": [
-    "Kristin Scott Thomas",
-    "Alex Lutz",
-    "Pascale Arbillot",
-    "Bernard Le Coq",
-    "Panayotis Pascot",
-    "Anaïde Rozam"
-   ],
-   "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
-  },
-  "bd-gabin": {
-   "titre": "Gabin",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Documentaire",
-   "duree_min": 96,
-   "realisateurs": [
-    "Maxence Voiseux"
-   ],
-   "acteurs": [],
-   "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves.",
-   "bande_annonce": "https://youtu.be/IqYpg686N68?si=nZs3W0z6cdVwMW5N"
-  },
-  "bd-affreunard": {
-   "titre": "Affreunard",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 44,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=1eRSBb9njcM"
-  },
-  "ga-213": {
-   "titre": "Gabin",
-   "titre_original": "Gabin",
-   "affiche": "https://cinegrandangle.fr/img/w780/cVEnzhnfFvfwAeqF7hHAj6hPG7t.jpg",
-   "genres": "Documentaire",
-   "duree_min": 105,
-   "realisateurs": [
-    "Maxence Voiseux"
-   ],
-   "acteurs": [
-    "Gabin Jourdel",
-    "Patricia Jourdel",
-    "Dominique Jourdel",
-    "Lilou Duflos-Lamotte",
-    "Catherine Ranson"
-   ],
-   "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
   },
   "1000004190": {
    "titre": "Demain je tombe amoureux",
@@ -498,121 +388,230 @@
    "acteurs": [],
    "synopsis": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film.",
    "bande_annonce": "https://youtu.be/MMik3nbb49k?si=dhHao28IsjbAftS6"
+  },
+  "ga-219": {
+   "titre": "Fatherland",
+   "titre_original": "Fatherland",
+   "affiche": "https://cinegrandangle.fr/img/w780/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
+   "genres": "Drame, Histoire",
+   "duree_min": 82,
+   "realisateurs": [
+    "Paweł Pawlikowski"
+   ],
+   "acteurs": [
+    "Sandra Hüller",
+    "Hanns Zischler",
+    "August Diehl",
+    "Anna Madeley",
+    "Devid Striesow"
+   ],
+   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide."
+  },
+  "ga-218": {
+   "titre": "Forty Love",
+   "titre_original": "Forty Love",
+   "affiche": "https://cinegrandangle.fr/img/w780/fjhoTatns4b82HHUqB4duq3iy1b.jpg",
+   "genres": "Drame, Romance, Thriller",
+   "duree_min": 94,
+   "realisateurs": [
+    "Pierre-Ange Carlotti"
+   ],
+   "acteurs": [
+    "Paul Kircher",
+    "Romeo Beckham",
+    "Guillaume Canet",
+    "Benjamin Voisin",
+    "Catherine Deneuve"
+   ],
+   "synopsis": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour. Un adversaire inattendu, aussi puissant que redoutable."
+  },
+  "ga-208": {
+   "titre": "Paper Tiger",
+   "titre_original": "Paper Tiger",
+   "affiche": "https://cinegrandangle.fr/img/w780/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+   "genres": "Crime, Drame, Thriller",
+   "duree_min": 115,
+   "realisateurs": [
+    "James Gray"
+   ],
+   "acteurs": [
+    "Adam Driver",
+    "Miles Teller",
+    "Scarlett Johansson",
+    "Gavin Goudey",
+    "Roman Engel"
+   ],
+   "synopsis": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+  },
+  "1000004528": {
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "titre_original": "The Hunger Games: Sunrise On The Reaping",
+   "affiche": "https://all.web.img.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
+   "genres": "Action, Aventure, Drame, Science fiction",
+   "duree_min": 158,
+   "realisateurs": [
+    "Francis Lawrence"
+   ],
+   "acteurs": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace",
+    "Jesse Plemons",
+    "Ralph Fiennes",
+    "Glenn Close"
+   ],
+   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
+  },
+  "1000016814": {
+   "titre": "Mon beau-père, ma belle-fille et moi",
+   "titre_original": "Focker In-Law",
+   "affiche": "https://all.web.img.acsta.net/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+   "genres": "Comédie",
+   "duree_min": 106,
+   "realisateurs": [
+    "John Hamburg"
+   ],
+   "acteurs": [
+    "Robert De Niro",
+    "Ben Stiller",
+    "Ariana Grande",
+    "Owen Wilson",
+    "Teri Polo",
+    "Blythe Danner"
+   ],
+   "synopsis": "Un nouveau film de la franchise Mon beau-père et moi."
+  },
+  "1000018371": {
+   "titre": "Changer l'eau des fleurs",
+   "titre_original": "Changer l'eau des fleurs",
+   "affiche": "https://all.web.img.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
+   "genres": "Drame",
+   "duree_min": 138,
+   "realisateurs": [
+    "Jean-Pierre Jeunet"
+   ],
+   "acteurs": [
+    "Leïla Bekhti",
+    "Matthias Schoenaerts",
+    "Melvil Poupaud",
+    "Anouk Grinberg",
+    "Sergio Castellitto",
+    "Alban Lenoir"
+   ],
+   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  },
+  "1000031164": {
+   "titre": "Fatherland",
+   "titre_original": "Fatherland",
+   "affiche": "https://all.web.img.acsta.net/img/7f/46/7f464f4f65963547a0178df4eb1ea0f1.jpg",
+   "genres": "Drame",
+   "duree_min": 82,
+   "realisateurs": [
+    "Pawel Pawlikowski"
+   ],
+   "acteurs": [
+    "Sandra Hüller",
+    "Hanns Zischler",
+    "August Diehl",
+    "Anna Madeley",
+    "Devid Striesow",
+    "Theo Trebs"
+   ],
+   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
+  },
+  "1000034007": {
+   "titre": "Scrooge",
+   "titre_original": "Ebenezer",
+   "affiche": "https://all.web.img.acsta.net/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
+   "genres": "Fantastique, Drame, Aventure",
+   "duree_min": 116,
+   "realisateurs": [
+    "Ti West"
+   ],
+   "acteurs": [
+    "Johnny Depp",
+    "Rupert Grint",
+    "Daisy Ridley",
+    "Sam Claflin",
+    "Ian McKellen",
+    "Andrea Riseborough"
+   ],
+   "synopsis": "Pour changer son futur, Scrooge va revivre son passé."
+  },
+  "298024": {
+   "titre": "Wild Horse Nine",
+   "titre_original": "Wild Horse Nine",
+   "affiche": "https://all.web.img.acsta.net/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+   "genres": "Thriller",
+   "duree_min": 118,
+   "realisateurs": [
+    "Martin McDonagh"
+   ],
+   "acteurs": [
+    "Sam Rockwell",
+    "John Malkovich",
+    "Steve Buscemi",
+    "Parker Posey",
+    "Tom Waits",
+    "Mariana Di Girólamo"
+   ],
+   "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
+  },
+  "312529": {
+   "titre": "Billie, à la croisée des mondes",
+   "titre_original": "Disney's Hexed",
+   "affiche": "https://all.web.img.acsta.net/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
+   "genres": "Animation, Famille, Fantastique, Aventure, Comédie",
+   "duree_min": 106,
+   "realisateurs": [
+    "Fawn Veerasunthorn",
+    "Jason Hand",
+    "Josie Trinidad"
+   ],
+   "acteurs": [
+    "Chloé Jouannet",
+    "Valérie Siclay",
+    "Jodie Foster",
+    "Jeremy Ferrari",
+    "Nathalie Kanoui",
+    "Franck Vincent"
+   ],
+   "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
+  },
+  "313265": {
+   "titre": "Astérix - Le Royaume de Nubie",
+   "titre_original": "Astérix - Le Royaume de Nubie",
+   "affiche": "https://all.web.img.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
+   "genres": "Animation, Famille, Aventure, Comédie, Historique",
+   "duree_min": 86,
+   "realisateurs": [
+    "Alexandre Heboyan"
+   ],
+   "acteurs": [
+    "Christian Clavier",
+    "François-Xavier Demaison",
+    "Eye Haïdara",
+    "Issa Doumbia",
+    "Claudia Tagbo",
+    "Lucien Jean-Baptiste"
+   ],
+   "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
+  },
+  "bd-mon-beau-pere-ma-belle-fille-et-moi": {
+   "titre": "Mon Beau Père Ma Belle Fille et Moi",
+   "titre_original": null,
+   "affiche": null,
+   "genres": "Comédie",
+   "duree_min": 100,
+   "realisateurs": [
+    "John Hamburg"
+   ],
+   "acteurs": [],
+   "synopsis": "Nouveau chapitre de la saga “Mon beau-père et moi” avec le duo de choc Ben Stiller et Robert De Niro, MON BEAU-PÈRE, MA BELLE-FILLE ET MOI marquera l’arrivée d’une nouvelle venue de taille dans le rôle de la belle-fille -12 -12 -12 -12 Conférence à 19h30 suivie de la captation de Ruy Blas à 20h30",
+   "bande_annonce": "https://www.youtube.com/watch?v=aVRwOtD6Jh0"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-14",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "1000022995",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:00",
-   "cinema": "P1042",
-   "movie": "1000014559",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-gabin",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-211",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-212",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000027620",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "316136",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:30",
-   "cinema": "BDL",
-   "movie": "bd-gabin",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-affreunard",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000004190",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000043822",
-   "version": "VOSTFR",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "1000047295",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-210",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-213",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
   {
    "date": "2026-12-16",
    "time": "10:00",
@@ -647,6 +646,22 @@
   },
   {
    "date": "2026-12-16",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "1000038378",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "312529",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-16",
    "time": "16:30",
    "cinema": "P1042",
    "movie": "1000046705",
@@ -660,6 +675,22 @@
    "movie": "1000014559",
    "version": "VOSTFR",
    "screen": null
+  },
+  {
+   "date": "2026-12-16",
+   "time": "20:00",
+   "cinema": "P1039",
+   "movie": "1000004528",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "20:00",
+   "cinema": "P1039",
+   "movie": "1000016814",
+   "version": "VF",
+   "screen": "SALLE 2"
   },
   {
    "date": "2026-12-16",
@@ -679,11 +710,35 @@
   },
   {
    "date": "2026-12-17",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-17",
    "time": "20:00",
    "cinema": "P1042",
    "movie": "1000038378",
    "version": "VF",
    "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000034007",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
   },
   {
    "date": "2026-12-18",
@@ -727,6 +782,14 @@
   },
   {
    "date": "2026-12-19",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "312529",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-19",
    "time": "17:30",
    "cinema": "P1051",
    "movie": "ga-209",
@@ -753,9 +816,25 @@
    "date": "2026-12-19",
    "time": "20:30",
    "cinema": "BDL",
-   "movie": "ga-217",
+   "movie": "bd-mon-beau-pere-ma-belle-fille-et-moi",
    "version": "VF",
    "screen": null
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000038378",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VF",
+   "screen": "SALLE 1"
   },
   {
    "date": "2026-12-19",
@@ -780,6 +859,22 @@
    "movie": "bd-billie",
    "version": "VF",
    "screen": null
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "cinema": "P1039",
+   "movie": "313265",
+   "version": "VF",
+   "screen": "SALLE 1"
   },
   {
    "date": "2026-12-20",
@@ -812,6 +907,174 @@
    "movie": "1000004190",
    "version": "VF",
    "screen": null
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "1000022995",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "1000031164",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:30",
+   "cinema": "BDL",
+   "movie": "bd-mon-beau-pere-ma-belle-fille-et-moi",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "298024",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "313265",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "1000027620",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:00",
+   "cinema": "P1042",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "1000014559",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-218",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-219",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "1000016814",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "1000031164",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:30",
+   "cinema": "BDL",
+   "movie": "1000004190",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "1000014559",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "1000041096",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-billie",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "1000043822",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-208",
+   "version": "VOSTFR",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-210",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "1000022995",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "1000043822",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
   }
  ],
  "erreurs": []
