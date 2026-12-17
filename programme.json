@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-16T16:31+01:00",
- "du": "2026-12-16",
- "au": "2026-12-22",
+ "genere_le": "2026-12-17T12:09+01:00",
+ "du": "2026-12-17",
+ "au": "2026-12-23",
  "cinemas": [
   {
    "id": "P1039",
@@ -65,24 +65,6 @@
     "Benjamin Sarfati"
    ],
    "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
-  },
-  "ga-201": {
-   "titre": "Astérix : Le Royaume de Nubie",
-   "titre_original": "Astérix - Le Royaume de Nubie",
-   "affiche": "https://cinegrandangle.fr/img/w780/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
-   "genres": "Animation, Aventure, Comédie, Familial, Fantastique",
-   "duree_min": 86,
-   "realisateurs": [
-    "Alexandre Heboyan"
-   ],
-   "acteurs": [
-    "Christian Clavier",
-    "François-Xavier Demaison",
-    "Bernard Alane",
-    "Issa Doumbia",
-    "Eye Haïdara"
-   ],
-   "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village."
   },
   "1000041096": {
    "titre": "Le Noël d'Ernest et Célestine",
@@ -189,19 +171,6 @@
     "Pétruche Mbomba"
    ],
    "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
-  },
-  "1000046705": {
-   "titre": "À la poursuite de l’Affreunard",
-   "titre_original": "À la poursuite de l’Affreunard",
-   "affiche": "https://all.web.img.acsta.net/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg",
-   "genres": "Animation, Famille",
-   "duree_min": 44,
-   "realisateurs": [
-    "Benjamin Botella",
-    "Zoltan Horvath"
-   ],
-   "acteurs": [],
-   "synopsis": "Un programme de 3 courts-métrages d’animation. - Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête… - La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis. - À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
   },
   "1000038378": {
    "titre": "Claude",
@@ -376,19 +345,6 @@
    "synopsis": null,
    "bande_annonce": "https://youtu.be/l5q_zQzKva0?si=18sCKf-UIa_iFqOy"
   },
-  "bd-barca-zou": {
-   "titre": "Barça Zou",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "Comédie",
-   "duree_min": 86,
-   "realisateurs": [
-    "Paul Nouhet"
-   ],
-   "acteurs": [],
-   "synopsis": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film.",
-   "bande_annonce": "https://youtu.be/MMik3nbb49k?si=dhHao28IsjbAftS6"
-  },
   "ga-219": {
    "titre": "Fatherland",
    "titre_original": "Fatherland",
@@ -442,25 +398,6 @@
     "Roman Engel"
    ],
    "synopsis": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-  },
-  "1000004528": {
-   "titre": "Hunger Games : Lever de soleil sur la moisson",
-   "titre_original": "The Hunger Games: Sunrise On The Reaping",
-   "affiche": "https://all.web.img.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-   "genres": "Action, Aventure, Drame, Science fiction",
-   "duree_min": 158,
-   "realisateurs": [
-    "Francis Lawrence"
-   ],
-   "acteurs": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace",
-    "Jesse Plemons",
-    "Ralph Fiennes",
-    "Glenn Close"
-   ],
-   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
   },
   "1000016814": {
    "titre": "Mon beau-père, ma belle-fille et moi",
@@ -609,97 +546,62 @@
    "acteurs": [],
    "synopsis": "Nouveau chapitre de la saga “Mon beau-père et moi” avec le duo de choc Ben Stiller et Robert De Niro, MON BEAU-PÈRE, MA BELLE-FILLE ET MOI marquera l’arrivée d’une nouvelle venue de taille dans le rôle de la belle-fille -12 -12 -12 -12 Conférence à 19h30 suivie de la captation de Ruy Blas à 20h30",
    "bande_annonce": "https://www.youtube.com/watch?v=aVRwOtD6Jh0"
+  },
+  "ga-220": {
+   "titre": "Le Merveilleux Hiver de Tom le chat",
+   "titre_original": "Dikkie Dik 2: Een nieuwe vriend voor Dikkie Dik",
+   "affiche": "https://cinegrandangle.fr/img/w780/l980A4ccRAVaSqshTMfdqI8dsj3.jpg",
+   "genres": "Familial, Animation, Aventure",
+   "duree_min": 62,
+   "realisateurs": [
+    "Joost van den Bosch"
+   ],
+   "acteurs": [
+    "André van Duin",
+    "Jan Decleir"
+   ],
+   "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu, qui se lance très vite à leur poursuite… Que la course en luge commence !"
+  },
+  "204864": {
+   "titre": "Le Chat chapeauté",
+   "titre_original": "The Cat In The Hat",
+   "affiche": "https://all.web.img.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
+   "genres": "Animation, Aventure, Comédie",
+   "duree_min": 107,
+   "realisateurs": [
+    "Alessandro Carloni",
+    "Erica Rivinoja"
+   ],
+   "acteurs": [
+    "Ahmed Sylla",
+    "Xochitl Gomez",
+    "Matt Berry",
+    "Quinta Brunson",
+    "Paula Pell",
+    "Tiago Martinez"
+   ],
+   "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
+  },
+  "302095": {
+   "titre": "Du fioul dans les artères",
+   "titre_original": "Du fioul dans les artères",
+   "affiche": "https://all.web.img.acsta.net/img/0e/76/0e7668d9363d3f802f54dc5dd2e92ae3.jpg",
+   "genres": "Drame, Romance",
+   "duree_min": 91,
+   "realisateurs": [
+    "Pierre Le Gall"
+   ],
+   "acteurs": [
+    "Alexis Manenti",
+    "Julian Swiezewski",
+    "Armindo Alves",
+    "Stéphanie Chamot",
+    "Michael Lavin"
+   ],
+   "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-16",
-   "time": "10:00",
-   "cinema": "P1042",
-   "movie": "1000041096",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:30",
-   "cinema": "P1051",
-   "movie": "ga-201",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "11:00",
-   "cinema": "BDL",
-   "movie": "bd-billie",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-16",
-   "time": "14:00",
-   "cinema": "BDL",
-   "movie": "bd-barca-zou",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "1000038378",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:30",
-   "cinema": "P1042",
-   "movie": "1000046705",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "1000014559",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "cinema": "P1039",
-   "movie": "1000004528",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "cinema": "P1039",
-   "movie": "1000016814",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "1000027620",
-   "version": "VF",
-   "screen": null
-  },
   {
    "date": "2026-12-17",
    "time": "17:30",
@@ -1074,6 +976,62 @@
    "cinema": "P1039",
    "movie": "1000043822",
    "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:00",
+   "cinema": "P1051",
+   "movie": "ga-215",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:00",
+   "cinema": "P1051",
+   "movie": "ga-220",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:30",
+   "cinema": "P1042",
+   "movie": "204864",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "17:30",
+   "cinema": "P1039",
+   "movie": "1000038378",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "17:30",
+   "cinema": "P1039",
+   "movie": "1000041096",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "302095",
+   "version": "VF",
    "screen": "SALLE 2"
   }
  ],
