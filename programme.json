@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-17T12:09+01:00",
- "du": "2026-12-17",
- "au": "2026-12-23",
+ "genere_le": "2026-12-18T11:42+01:00",
+ "du": "2026-12-18",
+ "au": "2026-12-24",
  "cinemas": [
   {
    "id": "P1039",
@@ -190,24 +190,6 @@
     "Albane Beaugé"
    ],
    "synopsis": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
-  },
-  "ga-200": {
-   "titre": "Scrooge",
-   "titre_original": "Ebenezer",
-   "affiche": "https://cinegrandangle.fr/img/w780/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg",
-   "genres": "Fantastique, Comédie",
-   "duree_min": 115,
-   "realisateurs": [
-    "Ti West"
-   ],
-   "acteurs": [
-    "Johnny Depp",
-    "Rupert Grint",
-    "Daisy Ridley",
-    "Tramell Tillman",
-    "Ian McKellen"
-   ],
-   "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur."
   },
   "ga-214": {
    "titre": "Dune : Troisième partie",
@@ -599,33 +581,65 @@
     "Michael Lavin"
    ],
    "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
+  },
+  "ga-221": {
+   "titre": "Jumanji : Bienvenue dans notre Monde",
+   "titre_original": "Jumanji: Open World",
+   "affiche": "https://cinegrandangle.fr/img/w780/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+   "genres": "Aventure, Comédie, Fantastique",
+   "duree_min": 121,
+   "realisateurs": [
+    "Jake Kasdan"
+   ],
+   "acteurs": [
+    "Dwayne Johnson",
+    "Kevin Hart",
+    "Jack Black",
+    "Karen Gillan",
+    "Alex Wolff"
+   ],
+   "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
+  },
+  "ga-222": {
+   "titre": "Avengers : Doomsday",
+   "titre_original": "Avengers: Doomsday",
+   "affiche": "https://cinegrandangle.fr/img/w780/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+   "genres": "Science-Fiction, Action, Aventure",
+   "duree_min": 165,
+   "realisateurs": [
+    "Joe Russo"
+   ],
+   "acteurs": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal",
+    "Paul Rudd"
+   ],
+   "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom."
+  },
+  "269068": {
+   "titre": "Avengers: Doomsday",
+   "titre_original": "Avengers: Doomsday",
+   "affiche": "https://all.web.img.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
+   "genres": "Aventure, Action",
+   "duree_min": 151,
+   "realisateurs": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "acteurs": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal",
+    "Paul Rudd",
+    "Anthony Mackie"
+   ],
+   "synopsis": "Avengers : Doomsday constitue un crossover d’une ampleur inégalée pour Marvel Studios. Il réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film déploie une envergure spectaculaire tout en proposant une histoire centrée sur les personnages, à la fois profondément personnelle, drôle et chargée d’émotion."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-17",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-200",
-   "version": "VOSTFR",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "324508",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "20:00",
-   "cinema": "P1042",
-   "movie": "1000038378",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
   {
    "date": "2026-12-18",
    "time": "20:30",
@@ -1033,6 +1047,38 @@
    "movie": "302095",
    "version": "VF",
    "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "269068",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:00",
+   "cinema": "P1051",
+   "movie": "ga-221",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:00",
+   "cinema": "P1051",
+   "movie": "ga-222",
+   "version": "VF",
+   "screen": "Salle 2"
   }
  ],
  "erreurs": []
