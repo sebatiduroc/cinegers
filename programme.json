@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-18T11:42+01:00",
- "du": "2026-12-18",
- "au": "2026-12-24",
+ "genere_le": "2026-12-19T11:13+01:00",
+ "du": "2026-12-19",
+ "au": "2026-12-25",
  "cinemas": [
   {
    "id": "P1039",
@@ -438,25 +438,6 @@
    ],
    "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
   },
-  "1000034007": {
-   "titre": "Scrooge",
-   "titre_original": "Ebenezer",
-   "affiche": "https://all.web.img.acsta.net/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-   "genres": "Fantastique, Drame, Aventure",
-   "duree_min": 116,
-   "realisateurs": [
-    "Ti West"
-   ],
-   "acteurs": [
-    "Johnny Depp",
-    "Rupert Grint",
-    "Daisy Ridley",
-    "Sam Claflin",
-    "Ian McKellen",
-    "Andrea Riseborough"
-   ],
-   "synopsis": "Pour changer son futur, Scrooge va revivre son passé."
-  },
   "298024": {
    "titre": "Wild Horse Nine",
    "titre_original": "Wild Horse Nine",
@@ -640,46 +621,6 @@
   }
  },
  "seances": [
-  {
-   "date": "2026-12-18",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000018371",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000034007",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-214",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-215",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "21:00",
-   "cinema": "BDL",
-   "movie": "bd-billie",
-   "version": "VF",
-   "screen": null
-  },
   {
    "date": "2026-12-19",
    "time": "15:30",
