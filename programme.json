@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-20T11:17+01:00",
- "du": "2026-12-20",
- "au": "2026-12-26",
+ "genere_le": "2026-12-21T13:08+01:00",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
  "cinemas": [
   {
    "id": "P1039",
@@ -29,24 +29,6 @@
   }
  ],
  "films": {
-  "ga-197": {
-   "titre": "Billie, à la croisée des mondes",
-   "titre_original": "Hexed",
-   "affiche": "https://cinegrandangle.fr/img/w780/oifSgkd0jb7ycHUld3IKRVCvmyZ.jpg",
-   "genres": "Aventure, Animation, Familial, Fantastique, Comédie",
-   "duree_min": 103,
-   "realisateurs": [
-    "Jason Hand"
-   ],
-   "acteurs": [
-    "Hailee Steinfeld",
-    "Rashida Jones",
-    "Jodie Foster",
-    "Walton Goggins",
-    "Tracey Ullman"
-   ],
-   "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…"
-  },
   "1000027620": {
    "titre": "Un bon petit soldat",
    "titre_original": "Un bon petit soldat",
@@ -639,81 +621,40 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=aVRwOtD6Jh0"
+  },
+  "ga-225": {
+   "titre": "Le Noël d'Ernest et Célestine",
+   "titre_original": "Le Noël d'Ernest et Célestine",
+   "affiche": "https://cinegrandangle.fr/img/w780/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
+   "genres": "Animation",
+   "duree_min": 71,
+   "realisateurs": [
+    "Aurélie Raphaël"
+   ],
+   "acteurs": [],
+   "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
+  },
+  "1000033622": {
+   "titre": "Mariage au goût d'orange",
+   "titre_original": "Mariage au goût d'orange",
+   "affiche": "https://all.web.img.acsta.net/img/1b/50/1b50049fc981113046fe9dc7c9aaa209.jpg",
+   "genres": "Comédie dramatique",
+   "duree_min": 115,
+   "realisateurs": [
+    "Christophe Honoré"
+   ],
+   "acteurs": [
+    "Adèle Exarchopoulos",
+    "Vincent Lacoste",
+    "Paul Kircher",
+    "Alban Lenoir",
+    "Nadia Tereszkiewicz",
+    "Malou Khebizi"
+   ],
+   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-20",
-   "time": "16:00",
-   "cinema": "BDL",
-   "movie": "bd-billie",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-20",
-   "time": "16:00",
-   "cinema": "P1039",
-   "movie": "1000018371",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "16:00",
-   "cinema": "P1039",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "16:00",
-   "cinema": "P1042",
-   "movie": "324508",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-197",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-214",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "18:30",
-   "cinema": "BDL",
-   "movie": "1000004190",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-20",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000022995",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "19:00",
-   "cinema": "P1039",
-   "movie": "1000031164",
-   "version": "VOSTFR",
-   "screen": "SALLE 1"
-  },
   {
    "date": "2026-12-21",
    "time": "15:30",
@@ -1017,6 +958,62 @@
    "movie": "ga-224",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:00",
+   "cinema": "P1042",
+   "movie": "274111",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "313265",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-221",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-225",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000033622",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VOSTFR",
+   "screen": "SALLE 1"
   }
  ],
  "erreurs": []
