@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-23T12:43+01:00",
- "du": "2026-12-23",
- "au": "2026-12-29",
+ "genere_le": "2026-12-24T12:48+01:00",
+ "du": "2026-12-24",
+ "au": "2026-12-30",
  "cinemas": [
   {
    "id": "P1039",
@@ -29,18 +29,6 @@
   }
  ],
  "films": {
-  "1000041096": {
-   "titre": "Le Noël d'Ernest et Célestine",
-   "titre_original": "Le Noël d'Ernest et Célestine",
-   "affiche": "https://all.web.img.acsta.net/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-   "genres": "Animation, Famille, Aventure, Comédie",
-   "duree_min": 71,
-   "realisateurs": [
-    "Aurélie Raphaël"
-   ],
-   "acteurs": [],
-   "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
-  },
   "1000014559": {
    "titre": "Paper Tiger",
    "titre_original": "Paper Tiger",
@@ -96,24 +84,6 @@
     "Rebecca Ferguson"
    ],
    "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir."
-  },
-  "ga-215": {
-   "titre": "Claude",
-   "titre_original": "Claude",
-   "affiche": "https://cinegrandangle.fr/img/w780/pLm5YMcyL6vNeRDNac9LcYp1yxh.jpg",
-   "genres": "Comédie, Familial",
-   "duree_min": 90,
-   "realisateurs": [
-    "Clément Michel"
-   ],
-   "acteurs": [
-    "André Dussollier",
-    "Valérie Donzelli",
-    "Kyan Khojandi",
-    "Marie-Julie Baup",
-    "Albane Beaugé"
-   ],
-   "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
   },
   "324508": {
    "titre": "Dune : Troisième partie",
@@ -210,41 +180,6 @@
     "Lucien Jean-Baptiste"
    ],
    "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
-  },
-  "ga-220": {
-   "titre": "Le Merveilleux Hiver de Tom le chat",
-   "titre_original": "Dikkie Dik 2: Een nieuwe vriend voor Dikkie Dik",
-   "affiche": "https://cinegrandangle.fr/img/w780/l980A4ccRAVaSqshTMfdqI8dsj3.jpg",
-   "genres": "Familial, Animation, Aventure",
-   "duree_min": 62,
-   "realisateurs": [
-    "Joost van den Bosch"
-   ],
-   "acteurs": [
-    "André van Duin",
-    "Jan Decleir"
-   ],
-   "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu, qui se lance très vite à leur poursuite… Que la course en luge commence !"
-  },
-  "204864": {
-   "titre": "Le Chat chapeauté",
-   "titre_original": "The Cat In The Hat",
-   "affiche": "https://all.web.img.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
-   "genres": "Animation, Aventure, Comédie",
-   "duree_min": 107,
-   "realisateurs": [
-    "Alessandro Carloni",
-    "Erica Rivinoja"
-   ],
-   "acteurs": [
-    "Ahmed Sylla",
-    "Xochitl Gomez",
-    "Matt Berry",
-    "Quinta Brunson",
-    "Paula Pell",
-    "Tiago Martinez"
-   ],
-   "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
   },
   "302095": {
    "titre": "Du fioul dans les artères",
@@ -519,17 +454,6 @@
    ],
    "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans."
   },
-  "bd-gruffalo": {
-   "titre": "Gruffalo",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 53,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=grSMxK5Lo_M"
-  },
   "bd-asterix": {
    "titre": "Asterix",
    "titre_original": null,
@@ -540,17 +464,6 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=OoObyOm2rfI"
-  },
-  "bd-viloent-night-2": {
-   "titre": "Viloent night 2",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 118,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=Xc9K54QPtXA"
   },
   "bd-ernest-et-celsetine": {
    "titre": "Ernest et celsetine",
@@ -626,89 +539,27 @@
    ],
    "acteurs": [],
    "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
+  },
+  "ga-193": {
+   "titre": "Camembert",
+   "titre_original": "Camembert",
+   "affiche": "https://cinegrandangle.fr/img/w780/jJECyLZIHUZxQbC1VowuURFs2Kl.jpg",
+   "genres": "Comédie",
+   "duree_min": 85,
+   "realisateurs": [
+    "Matthieu Rumani"
+   ],
+   "acteurs": [
+    "Kristin Scott Thomas",
+    "Alex Lutz",
+    "Pascale Arbillot",
+    "Bernard Le Coq",
+    "Guillermo Guiz"
+   ],
+   "synopsis": "Lors du dîner du réveillon chez les Roussel, Stan rencontre pour la première fois la grande famille bourgeoise de sa petite amie, Cléo. Tout semble parfait… jusqu’à ce que le groupe décide de lancer une partie de Trivial Pursuit. Face à ces érudits surentraînés, Stan sait qu’il n’a aucune chance. Mais France, sa belle-mère autoritaire, ne lui laisse pas le choix. Après tout, ce n’est \"qu’un jeu \"…"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-23",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "bd-gruffalo",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:00",
-   "cinema": "P1051",
-   "movie": "ga-215",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:00",
-   "cinema": "P1051",
-   "movie": "ga-220",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:30",
-   "cinema": "P1042",
-   "movie": "204864",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:30",
-   "cinema": "P1039",
-   "movie": "1000038378",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:30",
-   "cinema": "P1039",
-   "movie": "1000041096",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-asterix",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-23",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-viloent-night-2",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-23",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000018371",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "302095",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
   {
    "date": "2026-12-24",
    "time": "11:00",
@@ -1092,6 +943,62 @@
    "movie": "298873",
    "version": "VF",
    "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "15:00",
+   "cinema": "P1051",
+   "movie": "ga-193",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "15:00",
+   "cinema": "P1051",
+   "movie": "ga-222",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:30",
+   "cinema": "P1042",
+   "movie": "275256",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "269068",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "275256",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000033622",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VOSTFR",
+   "screen": "SALLE 1"
   }
  ],
  "erreurs": []
