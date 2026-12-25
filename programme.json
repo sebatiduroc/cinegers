@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-24T12:48+01:00",
- "du": "2026-12-24",
- "au": "2026-12-30",
+ "genere_le": "2026-12-25T12:42+01:00",
+ "du": "2026-12-25",
+ "au": "2026-12-31",
  "cinemas": [
   {
    "id": "P1039",
@@ -557,57 +557,47 @@
     "Guillermo Guiz"
    ],
    "synopsis": "Lors du dîner du réveillon chez les Roussel, Stan rencontre pour la première fois la grande famille bourgeoise de sa petite amie, Cléo. Tout semble parfait… jusqu’à ce que le groupe décide de lancer une partie de Trivial Pursuit. Face à ces érudits surentraînés, Stan sait qu’il n’a aucune chance. Mais France, sa belle-mère autoritaire, ne lui laisse pas le choix. Après tout, ce n’est \"qu’un jeu \"…"
+  },
+  "1000031926": {
+   "titre": "Avis de tempête",
+   "titre_original": "Avis de tempête",
+   "affiche": "https://all.web.img.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
+   "genres": "Comédie",
+   "duree_min": 91,
+   "realisateurs": [
+    "Ludovic Bernard"
+   ],
+   "acteurs": [
+    "Christian Clavier",
+    "Elsa Zylberstein",
+    "Maxime Gasteuil",
+    "François Berléand",
+    "Stéphane De Groodt",
+    "Sarah Stern"
+   ],
+   "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée."
+  },
+  "296439": {
+   "titre": "Wildwood : La Prophétie de la forêt",
+   "titre_original": "Wildwood",
+   "affiche": "https://all.web.img.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
+   "genres": "Animation, Aventure, Fantastique, Famille",
+   "duree_min": 132,
+   "realisateurs": [
+    "Travis Knight"
+   ],
+   "acteurs": [
+    "Peyton Elizabeth Lee",
+    "Jacob Tremblay",
+    "Mahershala Ali",
+    "Carey Mulligan",
+    "Awkwafina",
+    "Angela Bassett"
+   ],
+   "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-24",
-   "time": "11:00",
-   "cinema": "BDL",
-   "movie": "bd-asterix",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "269068",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "324508",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:00",
-   "cinema": "P1051",
-   "movie": "ga-221",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:00",
-   "cinema": "P1051",
-   "movie": "ga-222",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:00",
-   "cinema": "BDL",
-   "movie": "bd-ernest-et-celsetine",
-   "version": "VF",
-   "screen": null
-  },
   {
    "date": "2026-12-26",
    "time": "15:30",
@@ -999,6 +989,22 @@
    "movie": "324508",
    "version": "VOSTFR",
    "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "1000031926",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "15:00",
+   "cinema": "P1039",
+   "movie": "296439",
+   "version": "VF",
+   "screen": "SALLE 2"
   }
  ],
  "erreurs": []
