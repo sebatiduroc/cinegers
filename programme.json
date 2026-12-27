@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-26T12:11+01:00",
- "du": "2026-12-26",
- "au": "2027-01-01",
+ "genere_le": "2026-12-27T12:20+01:00",
+ "du": "2026-12-27",
+ "au": "2027-01-02",
  "cinemas": [
   {
    "id": "P1039",
@@ -255,60 +255,6 @@
    ],
    "synopsis": "Avengers : Doomsday constitue un crossover d’une ampleur inégalée pour Marvel Studios. Il réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film déploie une envergure spectaculaire tout en proposant une histoire centrée sur les personnages, à la fois profondément personnelle, drôle et chargée d’émotion."
   },
-  "ga-223": {
-   "titre": "Le Chat Chapeauté",
-   "titre_original": "The Cat in the Hat",
-   "affiche": "https://cinegrandangle.fr/img/w780/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
-   "genres": "Animation, Fantastique, Aventure, Familial, Comédie",
-   "duree_min": 108,
-   "realisateurs": [
-    "Erica Rivinoja"
-   ],
-   "acteurs": [
-    "Bill Hader",
-    "Xochitl Gomez",
-    "Tiago Martinez",
-    "Matt Berry",
-    "Quinta Brunson"
-   ],
-   "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville."
-  },
-  "ga-203": {
-   "titre": "Hunger Games : Lever de soleil sur la moisson",
-   "titre_original": "The Hunger Games: Sunrise on the Reaping",
-   "affiche": "https://cinegrandangle.fr/img/w780/2crlvf4VsSQORysk1A8o2jBUduI.jpg",
-   "genres": "Science-Fiction, Action, Aventure",
-   "duree_min": 159,
-   "realisateurs": [
-    "Francis Lawrence"
-   ],
-   "acteurs": [
-    "Joseph Zada",
-    "Jesse Plemons",
-    "Ralph Fiennes",
-    "Glenn Close",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène."
-  },
-  "ga-224": {
-   "titre": "Mariage au goût d'orange",
-   "titre_original": "Mariage au goût d'orange",
-   "affiche": "https://cinegrandangle.fr/img/w780/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
-   "genres": "Drame, Comédie",
-   "duree_min": 115,
-   "realisateurs": [
-    "Christophe Honoré"
-   ],
-   "acteurs": [
-    "Adèle Exarchopoulos",
-    "Vincent Lacoste",
-    "Paul Kircher",
-    "Alban Lenoir",
-    "Nadia Tereszkiewicz"
-   ],
-   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
-  },
   "1000024810": {
    "titre": "La Bola Negra",
    "titre_original": "La Bola Negra",
@@ -476,16 +422,6 @@
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=HuHGcT1eE_o"
   },
-  "bd-evt-asterix": {
-   "titre": "Asterix",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": null,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null
-  },
   "bd-capellito": {
    "titre": "Capellito",
    "titre_original": null,
@@ -595,97 +531,82 @@
     "Angela Bassett"
    ],
    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
+  },
+  "ga-228": {
+   "titre": "Avis de tempête",
+   "titre_original": "Avis de tempête",
+   "affiche": "https://cinegrandangle.fr/img/w780/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+   "genres": "Comédie, Histoire",
+   "duree_min": 90,
+   "realisateurs": [
+    "Ludovic Bernard"
+   ],
+   "acteurs": [
+    "Christian Clavier",
+    "Elsa Zylberstein",
+    "Maxime Gasteuil",
+    "François Berléand",
+    "Sarah Stern"
+   ],
+   "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor ​ national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la ​ Culture missionné par De Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s'annonce mouvementée."
+  },
+  "ga-229": {
+   "titre": "La bola negra",
+   "titre_original": "La bola negra",
+   "affiche": "https://cinegrandangle.fr/img/w780/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
+   "genres": "Drame, Guerre",
+   "duree_min": 155,
+   "realisateurs": [
+    "Javier Ambrossi"
+   ],
+   "acteurs": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Lola Dueñas"
+   ],
+   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+  },
+  "ga-230": {
+   "titre": "Un peu avant minuit",
+   "titre_original": "Un peu avant minuit",
+   "affiche": "https://cinegrandangle.fr/img/w780/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
+   "genres": "Drame",
+   "duree_min": 107,
+   "realisateurs": [
+    "Nicolas Pariser"
+   ],
+   "acteurs": [
+    "Melvil Poupaud",
+    "Chiara Mastroianni",
+    "Golshifteh Farahani",
+    "Léonie Simaga",
+    "Clara Pacini"
+   ],
+   "synopsis": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
+  },
+  "319971": {
+   "titre": "Carmen, l’oiseau rebelle",
+   "titre_original": "Carmen, l’oiseau rebelle",
+   "affiche": "https://all.web.img.acsta.net/img/99/f5/99f561c6fd04c19f09b4622b4b71ee5a.jpg",
+   "genres": "Animation",
+   "duree_min": 90,
+   "realisateurs": [
+    "Sébastien Laudenbach"
+   ],
+   "acteurs": [
+    "Camélia Jordana",
+    "Milo Machado-Graner",
+    "Soumaye Bocoum",
+    "Carl Malapa",
+    "Gaëtan Dupont",
+    "Evan Paturel"
+   ],
+   "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-26",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "312529",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-26",
-   "time": "17:30",
-   "cinema": "P1039",
-   "movie": "274111",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "17:30",
-   "cinema": "P1039",
-   "movie": "312529",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-214",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-223",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-evt-asterix",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-26",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "1000038378",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-26",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000024810",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "269068",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-203",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-224",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
   {
    "date": "2026-12-27",
    "time": "16:00",
@@ -1005,6 +926,70 @@
    "movie": "296439",
    "version": "VF",
    "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "269068",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "17:00",
+   "cinema": "P1039",
+   "movie": "319971",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-221",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-228",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000024810",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-229",
+   "version": "VOSTFR",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-230",
+   "version": "VF",
+   "screen": "Salle 2"
   }
  ],
  "erreurs": []
