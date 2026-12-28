@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-27T12:20+01:00",
- "du": "2026-12-27",
- "au": "2027-01-02",
+ "genere_le": "2026-12-28T14:32+01:00",
+ "du": "2026-12-28",
+ "au": "2027-01-03",
  "cinemas": [
   {
    "id": "P1039",
@@ -47,25 +47,6 @@
     "Holden Goodman"
    ],
    "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-  },
-  "1000038378": {
-   "titre": "Claude",
-   "titre_original": "Claude",
-   "affiche": "https://all.web.img.acsta.net/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
-   "genres": "Comédie",
-   "duree_min": 90,
-   "realisateurs": [
-    "Clément Michel"
-   ],
-   "acteurs": [
-    "André Dussollier",
-    "Valérie Donzelli",
-    "Kyan Khojandi",
-    "Marie-Julie Baup",
-    "Clémentine Célarié",
-    "Albane Beaugé"
-   ],
-   "synopsis": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
   },
   "ga-214": {
    "titre": "Dune : Troisième partie",
@@ -294,18 +275,6 @@
    ],
    "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
   },
-  "ga-225": {
-   "titre": "Le Noël d'Ernest et Célestine",
-   "titre_original": "Le Noël d'Ernest et Célestine",
-   "affiche": "https://cinegrandangle.fr/img/w780/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
-   "genres": "Animation",
-   "duree_min": 71,
-   "realisateurs": [
-    "Aurélie Raphaël"
-   ],
-   "acteurs": [],
-   "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
-  },
   "1000033622": {
    "titre": "Mariage au goût d'orange",
    "titre_original": "Mariage au goût d'orange",
@@ -421,17 +390,6 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=HuHGcT1eE_o"
-  },
-  "bd-capellito": {
-   "titre": "Capellito",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 40,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=0yIW2XU9ync"
   },
   "bd-un-peu-avant-minuit": {
    "titre": "Un Peu Avant Minuit",
@@ -604,89 +562,45 @@
     "Evan Paturel"
    ],
    "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+  },
+  "ga-208": {
+   "titre": "Paper Tiger",
+   "titre_original": "Paper Tiger",
+   "affiche": "https://cinegrandangle.fr/img/w780/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+   "genres": "Crime, Drame, Thriller",
+   "duree_min": 115,
+   "realisateurs": [
+    "James Gray"
+   ],
+   "acteurs": [
+    "Adam Driver",
+    "Miles Teller",
+    "Scarlett Johansson",
+    "Gavin Goudey",
+    "Roman Engel"
+   ],
+   "synopsis": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+  },
+  "ga-201": {
+   "titre": "Astérix : Le Royaume de Nubie",
+   "titre_original": "Astérix - Le Royaume de Nubie",
+   "affiche": "https://cinegrandangle.fr/img/w780/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
+   "genres": "Animation, Aventure, Comédie, Familial, Fantastique",
+   "duree_min": 86,
+   "realisateurs": [
+    "Alexandre Heboyan"
+   ],
+   "acteurs": [
+    "Christian Clavier",
+    "François-Xavier Demaison",
+    "Bernard Alane",
+    "Issa Doumbia",
+    "Eye Haïdara"
+   ],
+   "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-27",
-   "time": "16:00",
-   "cinema": "BDL",
-   "movie": "bd-capellito",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-27",
-   "time": "16:00",
-   "cinema": "P1042",
-   "movie": "274111",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "1000018371",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-221",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "17:30",
-   "cinema": "P1051",
-   "movie": "ga-225",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "18:30",
-   "cinema": "BDL",
-   "movie": "bd-asterix",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-27",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "1000038378",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-27",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000033622",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "324508",
-   "version": "VOSTFR",
-   "screen": "SALLE 1"
-  },
   {
    "date": "2026-12-28",
    "time": "15:00",
@@ -990,6 +904,62 @@
    "movie": "ga-230",
    "version": "VF",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:00",
+   "cinema": "P1042",
+   "movie": "269068",
+   "version": "VF",
+   "screen": "CINEMA DE MAUVEZIN"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:30",
+   "cinema": "P1051",
+   "movie": "ga-201",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:30",
+   "cinema": "P1051",
+   "movie": "ga-208",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:30",
+   "cinema": "P1039",
+   "movie": "1000018371",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:30",
+   "cinema": "P1039",
+   "movie": "274111",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "1000031926",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "21:00",
+   "cinema": "P1039",
+   "movie": "298873",
+   "version": "VF",
+   "screen": "SALLE 2"
   }
  ],
  "erreurs": []
