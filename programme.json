@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-29T13:54+01:00",
- "du": "2026-12-29",
- "au": "2027-01-04",
+ "genere_le": "2026-12-30T13:06+01:00",
+ "du": "2026-12-30",
+ "au": "2027-01-05",
  "cinemas": [
   {
    "id": "P1039",
@@ -29,25 +29,6 @@
   }
  ],
  "films": {
-  "1000014559": {
-   "titre": "Paper Tiger",
-   "titre_original": "Paper Tiger",
-   "affiche": "https://all.web.img.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-   "genres": "Thriller, Policier, Drame",
-   "duree_min": 114,
-   "realisateurs": [
-    "James Gray"
-   ],
-   "acteurs": [
-    "Adam Driver",
-    "Scarlett Johansson",
-    "Miles Teller",
-    "Rosslyn Luke",
-    "Michael Alix",
-    "Holden Goodman"
-   ],
-   "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-  },
   "324508": {
    "titre": "Dune : Troisième partie",
    "titre_original": "Dune: Part Three",
@@ -67,24 +48,6 @@
    ],
    "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
   },
-  "ga-219": {
-   "titre": "Fatherland",
-   "titre_original": "Fatherland",
-   "affiche": "https://cinegrandangle.fr/img/w780/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
-   "genres": "Drame, Histoire",
-   "duree_min": 82,
-   "realisateurs": [
-    "Paweł Pawlikowski"
-   ],
-   "acteurs": [
-    "Sandra Hüller",
-    "Hanns Zischler",
-    "August Diehl",
-    "Anna Madeley",
-    "Devid Striesow"
-   ],
-   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide."
-  },
   "1000018371": {
    "titre": "Changer l'eau des fleurs",
    "titre_original": "Changer l'eau des fleurs",
@@ -103,25 +66,6 @@
     "Alban Lenoir"
    ],
    "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
-  },
-  "313265": {
-   "titre": "Astérix - Le Royaume de Nubie",
-   "titre_original": "Astérix - Le Royaume de Nubie",
-   "affiche": "https://all.web.img.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-   "genres": "Animation, Famille, Aventure, Comédie, Historique",
-   "duree_min": 86,
-   "realisateurs": [
-    "Alexandre Heboyan"
-   ],
-   "acteurs": [
-    "Christian Clavier",
-    "François-Xavier Demaison",
-    "Eye Haïdara",
-    "Issa Doumbia",
-    "Claudia Tagbo",
-    "Lucien Jean-Baptiste"
-   ],
-   "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
   },
   "ga-221": {
    "titre": "Jumanji : Bienvenue dans notre Monde",
@@ -268,35 +212,6 @@
    "acteurs": [],
    "synopsis": null,
    "bande_annonce": "https://www.youtube.com/watch?v=OoObyOm2rfI"
-  },
-  "bd-ernest-et-celsetine": {
-   "titre": "Ernest et celsetine",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 71,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=HuHGcT1eE_o"
-  },
-  "ga-216": {
-   "titre": "Jupiter",
-   "titre_original": "Jupiter",
-   "affiche": "https://cinegrandangle.fr/img/w780/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
-   "genres": "Drame, Thriller",
-   "duree_min": 87,
-   "realisateurs": [
-    "Alexandre Smia"
-   ],
-   "acteurs": [
-    "Denis Ménochet",
-    "Ella Rumpf",
-    "Céline Sallette",
-    "Dominique Blanc",
-    "Reda Kateb"
-   ],
-   "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
   },
   "298873": {
    "titre": "Gabin",
@@ -543,81 +458,46 @@
    "realisateurs": [],
    "acteurs": [],
    "synopsis": null
+  },
+  "ga-231": {
+   "titre": "Behemoth!",
+   "titre_original": "Behemoth!",
+   "affiche": "https://cinegrandangle.fr/img/w780/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+   "genres": "Musique, Drame",
+   "duree_min": 127,
+   "realisateurs": [
+    "Tony Gilroy"
+   ],
+   "acteurs": [
+    "Pedro Pascal",
+    "Olivia Wilde",
+    "Eva Victor",
+    "Will Arnett",
+    "Erik Griffin"
+   ],
+   "synopsis": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais."
+  },
+  "1000014226": {
+   "titre": "Everybody Digs Bill Evans",
+   "titre_original": "Everybody Digs Bill Evans",
+   "affiche": "https://all.web.img.acsta.net/img/b0/80/b080f924e51f37dd658477a75c20f920.jpeg",
+   "genres": "Concert, Biopic",
+   "duree_min": 102,
+   "realisateurs": [
+    "Grant Gee"
+   ],
+   "acteurs": [
+    "Anders Danielsen Lie",
+    "Bill Pullman",
+    "Laurie Metcalf",
+    "Valene Kane",
+    "Katie McGrath",
+    "Barry Ward"
+   ],
+   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-29",
-   "time": "14:30",
-   "cinema": "BDL",
-   "movie": "bd-ernest-et-celsetine",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "1000014559",
-   "version": "VOSTFR",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "313265",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-asterix",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-29",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "ga-219",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-29",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-216",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "20:30",
-   "cinema": "P1051",
-   "movie": "ga-222",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "1000033622",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "21:00",
-   "cinema": "P1039",
-   "movie": "298873",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
   {
    "date": "2026-12-30",
    "time": "15:00",
@@ -945,6 +825,62 @@
    "movie": "ga-228",
    "version": "VF",
    "screen": "Salle 1"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "14:30",
+   "cinema": "BDL",
+   "movie": "1000033622",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2027-01-05",
+   "time": "18:00",
+   "cinema": "BDL",
+   "movie": "bd-wildwood",
+   "version": "VF",
+   "screen": null
+  },
+  {
+   "date": "2027-01-05",
+   "time": "20:30",
+   "cinema": "BDL",
+   "movie": "bd-everybody-digs-bill-evans",
+   "version": "VOSTFR",
+   "screen": null
+  },
+  {
+   "date": "2027-01-05",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000014226",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "274111",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-222",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-231",
+   "version": "VOSTFR",
+   "screen": "Salle 2"
   }
  ],
  "erreurs": []
