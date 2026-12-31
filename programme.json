@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-30T13:06+01:00",
- "du": "2026-12-30",
- "au": "2027-01-05",
+ "genere_le": "2026-12-31T13:35+01:00",
+ "du": "2026-12-31",
+ "au": "2027-01-06",
  "cinemas": [
   {
    "id": "P1039",
@@ -181,27 +181,6 @@
    ],
    "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
   },
-  "275256": {
-   "titre": "Léo, le chant des océans",
-   "titre_original": "Der letzte Walsänger",
-   "affiche": "https://all.web.img.acsta.net/img/97/66/97666bf650063193c0d28528d50df967.jpg",
-   "genres": "Animation, Famille",
-   "duree_min": 91,
-   "realisateurs": [
-    "Reza Memari",
-    "Steven Majaury",
-    "Pavel Hrubos"
-   ],
-   "acteurs": [
-    "Flemming Stein",
-    "Philipp Reinheimer",
-    "Arthur Dubois",
-    "Alessandro Bevilacqua",
-    "Sofia Abouatmane",
-    "Gauthier de Fauconval"
-   ],
-   "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans."
-  },
   "bd-asterix": {
    "titre": "Asterix",
    "titre_original": null,
@@ -224,24 +203,6 @@
    ],
    "acteurs": [],
    "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
-  },
-  "ga-193": {
-   "titre": "Camembert",
-   "titre_original": "Camembert",
-   "affiche": "https://cinegrandangle.fr/img/w780/jJECyLZIHUZxQbC1VowuURFs2Kl.jpg",
-   "genres": "Comédie",
-   "duree_min": 85,
-   "realisateurs": [
-    "Matthieu Rumani"
-   ],
-   "acteurs": [
-    "Kristin Scott Thomas",
-    "Alex Lutz",
-    "Pascale Arbillot",
-    "Bernard Le Coq",
-    "Guillermo Guiz"
-   ],
-   "synopsis": "Lors du dîner du réveillon chez les Roussel, Stan rencontre pour la première fois la grande famille bourgeoise de sa petite amie, Cléo. Tout semble parfait… jusqu’à ce que le groupe décide de lancer une partie de Trivial Pursuit. Face à ces érudits surentraînés, Stan sait qu’il n’a aucune chance. Mais France, sa belle-mère autoritaire, ne lui laisse pas le choix. Après tout, ce n’est \"qu’un jeu \"…"
   },
   "1000031926": {
    "titre": "Avis de tempête",
@@ -390,17 +351,6 @@
    ],
    "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village."
   },
-  "bd-capellito": {
-   "titre": "Capellito",
-   "titre_original": null,
-   "affiche": null,
-   "genres": "",
-   "duree_min": 54,
-   "realisateurs": [],
-   "acteurs": [],
-   "synopsis": null,
-   "bande_annonce": "https://www.youtube.com/watch?v=0yIW2XU9ync"
-  },
   "bd-everybody-digs-bill-evans": {
    "titre": "Everybody Digs Bill Evans",
    "titre_original": null,
@@ -495,89 +445,21 @@
     "Barry Ward"
    ],
    "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
+  },
+  "311446": {
+   "titre": "Ceux qui tiennent la laisse",
+   "titre_original": "Ceux qui tiennent la laisse",
+   "affiche": "https://all.web.img.acsta.net/img/4a/7e/4a7e8a99924250896da063e5c7aa5ee3.jpg",
+   "genres": "Documentaire",
+   "duree_min": null,
+   "realisateurs": [
+    "Gilles Balbastre"
+   ],
+   "acteurs": [],
+   "synopsis": "Au soir de la présidence d'Emmanuel Macron, CEUX QUI TIENNENT LA LAISSE dresse le bilan de la \" Start-up Nation \". À travers l'ascension de Xavier Niel, Patrick Drahi et d'une nouvelle génération de milliardaires, il enquête sur les liens entre argent, politique et médias, et dévoile les rouages d'un capitalisme qui prospère sur les crises qu'il contribue à produire."
   }
  },
  "seances": [
-  {
-   "date": "2026-12-30",
-   "time": "15:00",
-   "cinema": "P1051",
-   "movie": "ga-193",
-   "version": "VF",
-   "screen": "Salle 2"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "15:00",
-   "cinema": "P1051",
-   "movie": "ga-222",
-   "version": "VF",
-   "screen": "Salle 1"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "bd-capellito",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-30",
-   "time": "16:30",
-   "cinema": "P1042",
-   "movie": "275256",
-   "version": "VF",
-   "screen": "CINEMA DE MAUVEZIN"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "269068",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "17:00",
-   "cinema": "P1039",
-   "movie": "275256",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-everybody-digs-bill-evans",
-   "version": "VOSTFR",
-   "screen": null
-  },
-  {
-   "date": "2026-12-30",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "1000018371",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2026-12-30",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "1000033622",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "20:30",
-   "cinema": "P1039",
-   "movie": "324508",
-   "version": "VOSTFR",
-   "screen": "SALLE 1"
-  },
   {
    "date": "2026-12-31",
    "time": "15:00",
@@ -881,6 +763,22 @@
    "movie": "ga-231",
    "version": "VOSTFR",
    "screen": "Salle 2"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "274111",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:00",
+   "cinema": "P1039",
+   "movie": "311446",
+   "version": "VF",
+   "screen": "SALLE 1"
   }
  ],
  "erreurs": []
