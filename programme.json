@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-31T13:35+01:00",
- "du": "2026-12-31",
- "au": "2027-01-06",
+ "genere_le": "2027-01-01T14:02+01:00",
+ "du": "2027-01-01",
+ "au": "2027-01-07",
  "cinemas": [
   {
    "id": "P1039",
@@ -223,25 +223,6 @@
    ],
    "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée."
   },
-  "296439": {
-   "titre": "Wildwood : La Prophétie de la forêt",
-   "titre_original": "Wildwood",
-   "affiche": "https://all.web.img.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
-   "genres": "Animation, Aventure, Fantastique, Famille",
-   "duree_min": 132,
-   "realisateurs": [
-    "Travis Knight"
-   ],
-   "acteurs": [
-    "Peyton Elizabeth Lee",
-    "Jacob Tremblay",
-    "Mahershala Ali",
-    "Carey Mulligan",
-    "Awkwafina",
-    "Angela Bassett"
-   ],
-   "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
-  },
   "ga-228": {
    "titre": "Avis de tempête",
    "titre_original": "Avis de tempête",
@@ -457,25 +438,65 @@
    ],
    "acteurs": [],
    "synopsis": "Au soir de la présidence d'Emmanuel Macron, CEUX QUI TIENNENT LA LAISSE dresse le bilan de la \" Start-up Nation \". À travers l'ascension de Xavier Niel, Patrick Drahi et d'une nouvelle génération de milliardaires, il enquête sur les liens entre argent, politique et médias, et dévoile les rouages d'un capitalisme qui prospère sur les crises qu'il contribue à produire."
+  },
+  "ga-210": {
+   "titre": "Changer l'Eau des Fleurs",
+   "titre_original": "Changer l'Eau des Fleurs",
+   "affiche": "https://cinegrandangle.fr/img/w780/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
+   "genres": "Drame",
+   "duree_min": 138,
+   "realisateurs": [
+    "Jean-Pierre Jeunet"
+   ],
+   "acteurs": [
+    "Leïla Bekhti",
+    "Matthias Schoenaerts",
+    "Melvil Poupaud",
+    "Anouk Grinberg",
+    "Sergio Castellitto"
+   ],
+   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  },
+  "1000002678": {
+   "titre": "I Play Rocky",
+   "titre_original": "I Play Rocky",
+   "affiche": "https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+   "genres": "Biopic",
+   "duree_min": 128,
+   "realisateurs": [
+    "Peter Farrelly"
+   ],
+   "acteurs": [
+    "Anthony Ippolito",
+    "AnnaSophia Robb",
+    "P.J. Byrne",
+    "Toby Kebbell",
+    "Tracy Letts",
+    "Jay Duplass"
+   ],
+   "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa. Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
+  },
+  "1000026193": {
+   "titre": "Les Cœurs affamés",
+   "titre_original": "Succederà questa notte",
+   "affiche": "https://all.web.img.acsta.net/img/91/ab/91abe5e588536a8e640791f469a3032a.jpg",
+   "genres": "Comédie, Romance",
+   "duree_min": 103,
+   "realisateurs": [
+    "Nanni Moretti"
+   ],
+   "acteurs": [
+    "Louis Garrel",
+    "Jasmine Trinca",
+    "Hippolyte Girardot",
+    "Angela Finocchiaro",
+    "Melina Åkerman",
+    "Elena Lietti"
+   ],
+   "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue. Matteo n’arrive pas à oublier cette brève et improbable rencontre. Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés. Jusqu’au jour où le destin les réunit à nouveau…"
   }
  },
  "seances": [
-  {
-   "date": "2026-12-31",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "1000031926",
-   "version": "VF",
-   "screen": "SALLE 1"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "15:00",
-   "cinema": "P1039",
-   "movie": "296439",
-   "version": "VF",
-   "screen": "SALLE 2"
-  },
   {
    "date": "2027-01-01",
    "time": "15:30",
@@ -778,6 +799,38 @@
    "cinema": "P1039",
    "movie": "311446",
    "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-210",
+   "version": "VF",
+   "screen": "Salle 1"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "17:30",
+   "cinema": "P1051",
+   "movie": "ga-229",
+   "version": "VF",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000002678",
+   "version": "VOSTFR",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000026193",
+   "version": "VOSTFR",
    "screen": "SALLE 1"
   }
  ],
