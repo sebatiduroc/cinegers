@@ -1,7 +1,7 @@
 {
- "genere_le": "2027-01-01T14:02+01:00",
- "du": "2027-01-01",
- "au": "2027-01-07",
+ "genere_le": "2027-01-02T12:39+01:00",
+ "du": "2027-01-02",
+ "au": "2027-01-08",
  "cinemas": [
   {
    "id": "P1039",
@@ -494,33 +494,27 @@
     "Elena Lietti"
    ],
    "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue. Matteo n’arrive pas à oublier cette brève et improbable rencontre. Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés. Jusqu’au jour où le destin les réunit à nouveau…"
+  },
+  "ga-214": {
+   "titre": "Dune : Troisième partie",
+   "titre_original": "Dune: Part Three",
+   "affiche": "https://cinegrandangle.fr/img/w780/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+   "genres": "Science-Fiction, Aventure",
+   "duree_min": 150,
+   "realisateurs": [
+    "Denis Villeneuve"
+   ],
+   "acteurs": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson"
+   ],
+   "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir."
   }
  },
  "seances": [
-  {
-   "date": "2027-01-01",
-   "time": "15:30",
-   "cinema": "BDL",
-   "movie": "bd-le-chat-chapeaute",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2027-01-01",
-   "time": "18:00",
-   "cinema": "BDL",
-   "movie": "bd-wildwood",
-   "version": "VF",
-   "screen": null
-  },
-  {
-   "date": "2027-01-01",
-   "time": "20:30",
-   "cinema": "BDL",
-   "movie": "bd-barca-zou",
-   "version": "VF",
-   "screen": null
-  },
   {
    "date": "2027-01-02",
    "time": "17:00",
@@ -832,6 +826,38 @@
    "movie": "1000026193",
    "version": "VOSTFR",
    "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "1000033622",
+   "version": "VF",
+   "screen": "SALLE 2"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:30",
+   "cinema": "P1039",
+   "movie": "324508",
+   "version": "VF",
+   "screen": "SALLE 1"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-214",
+   "version": "VOSTFR",
+   "screen": "Salle 2"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:30",
+   "cinema": "P1051",
+   "movie": "ga-228",
+   "version": "VF",
+   "screen": "Salle 1"
   }
  ],
  "erreurs": []
